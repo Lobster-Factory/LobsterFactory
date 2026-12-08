@@ -90,13 +90,12 @@ content:
               - { name: name, label: "Name (e.g. Wing C.)", type: string }
               - { name: stars, label: Stars, type: number }
               - { name: text, label: Review text, type: text }
-      - name: instagramPhotos
-        label: Instagram panel photos
+      - name: instagramPosts
+        label: Instagram posts to show (open a post, copy its link)
         type: object
         list: true
         fields:
-          - { name: image, label: Photo path, type: string }
-          - { name: caption, label: Dish name, type: string }
+          - { name: url, label: "Post link (e.g. https://www.instagram.com/p/ABC123/)", type: string }
       - name: social
         label: Social links
         type: object

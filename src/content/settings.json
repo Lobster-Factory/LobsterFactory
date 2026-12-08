@@ -116,42 +116,15 @@
       "caption": "Shrimp Fried Rice"
     }
   ],
-  "instagramPhotos": [
+  "instagramPosts": [
     {
-      "image": "/gallery/new/boil-11.jpg",
-      "caption": "Lobster, King Crab & Snow Crab Spread"
+      "url": "https://www.instagram.com/p/De0iAeROI_w/"
     },
     {
-      "image": "/gallery/new/boil-01.jpg",
-      "caption": "Lobster Boil"
+      "url": "https://www.instagram.com/reel/De3CeDHOeIX/"
     },
     {
-      "image": "/gallery/new/boil-10.jpg",
-      "caption": "King Crab Legs Boil"
-    },
-    {
-      "image": "/gallery/new/boil-13.jpg",
-      "caption": "Dungeness Crab Boil"
-    },
-    {
-      "image": "/gallery/new/boil-08.jpg",
-      "caption": "Shrimp, Clams & Mussels Boil"
-    },
-    {
-      "image": "/gallery/new/boil-05.jpg",
-      "caption": "Snow Crab Legs Boil"
-    },
-    {
-      "image": "/gallery/new/boil-23.jpg",
-      "caption": "Shrimp Boil"
-    },
-    {
-      "image": "/gallery/new/boil-03.jpg",
-      "caption": "Clams Boil"
-    },
-    {
-      "image": "/gallery/new/boil-04.jpg",
-      "caption": "Mussels Boil"
+      "url": "https://www.instagram.com/p/DgGPVzWvkrs/"
     }
   ]
 }
