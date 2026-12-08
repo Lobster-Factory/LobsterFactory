@@ -33,6 +33,16 @@
     "text": "We're opening a new Lobster Factory restaurant with dine-in seating. Stay tuned for the grand opening!",
     "address": "4750 Yonge St, Toronto (Yonge & Sheppard)"
   },
+  "story": {
+    "enabled": true,
+    "heading": "From a food court stall to our own table",
+    "paragraphs": [
+      "Lobster Factory started as a little food court stall at 335 Yonge St, cooking seafood boils fresh to order, one bucket at a time.",
+      "Every order, every kind review, and every time you told a friend about us helped us get here. To everyone who's supported us along the way: thank you for growing with us.",
+      "Now we're leveling up with our own dine-in spot at Yonge & Sheppard. We can't wait to see some familiar faces around the table, meet a few new ones, and serve you a boil at your table."
+    ],
+    "signoff": "Coming soon. Follow us for the opening date!"
+  },
   "social": {
     "instagram": "https://www.instagram.com/lobsterfactory335/",
     "tiktok": "https://tiktok.com/@lobster.factory",

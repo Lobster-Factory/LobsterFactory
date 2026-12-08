@@ -60,6 +60,14 @@ content:
           - { name: heading, label: Heading, type: string }
           - { name: text, label: Message, type: text }
           - { name: address, label: New address, type: string }
+      - name: story
+        label: Our Story section
+        type: object
+        fields:
+          - { name: enabled, label: Show the section, type: boolean }
+          - { name: heading, label: Heading, type: string }
+          - { name: paragraphs, label: Paragraphs, type: text, list: true }
+          - { name: signoff, label: Closing line (shown next to the Instagram link), type: string }
       - name: social
         label: Social links
         type: object
