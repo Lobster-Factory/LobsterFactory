@@ -7,7 +7,7 @@ export function NewLocation() {
 
   return (
     <section aria-labelledby="new-location-heading" className="px-4 sm:px-6">
-      <div className="mx-auto flex max-w-6xl flex-col gap-4 rounded-2xl bg-red px-6 py-6 text-white sm:flex-row sm:items-center sm:justify-between sm:px-8">
+      <div className="mx-auto flex max-w-6xl flex-col gap-4 rounded-2xl bg-hot px-6 py-6 text-white sm:flex-row sm:items-center sm:justify-between sm:px-8">
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/80">
             New Location
@@ -18,7 +18,7 @@ export function NewLocation() {
           <p className="mt-1 text-white/90">{newLocation.text}</p>
         </div>
         {newLocation.address && (
-          <p className="flex shrink-0 items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-semibold text-red">
+          <p className="flex shrink-0 items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-semibold text-hot">
             <MapPin size={16} aria-hidden />
             {newLocation.address}
           </p>

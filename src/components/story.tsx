@@ -11,7 +11,7 @@ export function Story() {
     <section id="story" className="border-t border-line bg-sand py-16 sm:py-20">
       <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2">
         <div>
-          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-red">Our Story</p>
+          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-accent">Our Story</p>
           <h2 className="mb-6 text-4xl uppercase leading-tight text-ink sm:text-5xl">
             {story.heading}
           </h2>
@@ -25,7 +25,7 @@ export function Story() {
               href={siteConfig.social.instagram}
               target="_blank"
               rel="noreferrer noopener"
-              className="mt-8 inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 font-semibold text-white transition hover:bg-red"
+              className="mt-8 inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 font-semibold text-black transition hover:bg-accent-dark"
             >
               <InstagramIcon className="h-4 w-4" /> {story.signoff}
             </a>
@@ -55,8 +55,8 @@ export function Story() {
               </p>
               <p className="text-sm text-muted">{siteConfig.address.line1}</p>
             </li>
-            <li className="rounded-2xl border border-red bg-card p-5">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-red">Coming soon</p>
+            <li className="rounded-2xl border border-accent bg-card p-5">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">Coming soon</p>
               <p className="mt-1 font-heading text-xl font-bold uppercase text-ink">
                 Our own dine-in
               </p>

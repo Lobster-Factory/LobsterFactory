@@ -89,7 +89,14 @@ content:
         fields:
           - { name: label, label: Item, type: string, required: true }
           - { name: price, label: Price ($), type: number }
-          - { name: detail, label: Note, type: string }
+          - { name: image, label: "Photo path (e.g. /gallery/new/boil-06.jpg)", type: string }
+      - { name: sidesToChoose, label: Number of sides included, type: number }
+      - name: sides
+        label: Sides to choose from
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Side, type: string, required: true }
       - name: sauces
         label: Sauces
         type: object
@@ -102,6 +109,22 @@ content:
         list: true
         fields:
           - { name: label, label: Level, type: string, required: true }
+      - { name: premiumAddOnPrice, label: Premium add-on price ($), type: number }
+      - name: premiumAddOns
+        label: Premium add-ons
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Add-on, type: string, required: true }
+      - { name: specialsNote, label: Specials note, type: string }
+      - name: specials
+        label: Specials
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Item, type: string, required: true }
+          - { name: price, label: Price ($), type: number }
+          - { name: image, label: Photo path, type: string }
       - name: menuExtras
         label: Sides & shareables
         type: object
@@ -114,3 +137,10 @@ content:
         label: Fried rice choices
         type: string
         list: true
+      - { name: comboPrice, label: Combo drink price ($), type: number }
+      - name: comboDrinks
+        label: Combo drinks
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Drink, type: string, required: true }

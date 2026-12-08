@@ -36,7 +36,7 @@ export function Header() {
             <a
               key={link.href}
               href={link.href}
-              className="text-sm font-semibold text-ink/80 transition hover:text-red"
+              className="text-sm font-semibold text-ink/80 transition hover:text-accent"
             >
               {link.label}
             </a>
@@ -45,7 +45,7 @@ export function Header() {
 
         <a
           href={`tel:${siteConfig.phone}`}
-          className="hidden items-center gap-2 rounded-full bg-red px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-red-dark md:flex"
+          className="hidden items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-black transition hover:bg-accent-dark md:flex"
         >
           <Phone size={15} /> Order Now
         </a>
@@ -75,7 +75,7 @@ export function Header() {
           ))}
           <a
             href={`tel:${siteConfig.phone}`}
-            className="mt-4 flex items-center justify-center gap-2 rounded-full bg-red px-5 py-3 font-semibold text-white"
+            className="mt-4 flex items-center justify-center gap-2 rounded-full bg-accent px-5 py-3 font-semibold text-black"
           >
             <Phone size={16} /> Order Now · {siteConfig.phoneDisplay}
           </a>

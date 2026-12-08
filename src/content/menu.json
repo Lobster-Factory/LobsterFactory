@@ -1,20 +1,27 @@
 {
   "boilProteins": [
-    { "label": "Shrimp", "price": 18.99 },
-    { "label": "Headless Shrimp", "price": 22.99 },
-    { "label": "Mussels", "price": 18.99 },
-    { "label": "Clams", "price": 18.99 },
-    { "label": "Chicken Slices", "price": 16.99 },
-    { "label": "Snow Crab Legs", "price": 39.99 },
-    { "label": "Dungeness Crab", "price": 49.99 },
-    { "label": "Lobster", "price": 55.99 },
-    { "label": "King Crab Legs", "price": 85.99 }
+    { "label": "Shrimp", "price": 18.99, "image": "/gallery/new/boil-06.jpg" },
+    { "label": "Headless Shrimp", "price": 22.99, "image": "/gallery/headless-shrimp.jpg" },
+    { "label": "Mussels", "price": 18.99, "image": "/gallery/new/boil-04.jpg" },
+    { "label": "Clams", "price": 18.99, "image": "/gallery/new/boil-02.jpg" },
+    { "label": "Chicken Slices", "price": 16.99, "image": "/gallery/new/boil-17.jpg" },
+    { "label": "Snow Crab Legs", "price": 39.99, "image": "/gallery/new/boil-05.jpg" },
+    { "label": "Dungeness Crab", "price": 49.99, "image": "/gallery/new/boil-13.jpg" },
+    { "label": "Lobster", "price": 55.99, "image": "/gallery/new/boil-01.jpg" },
+    { "label": "King Crab Legs", "price": 85.99, "image": "/gallery/new/boil-10.jpg" }
+  ],
+  "sidesToChoose": 2,
+  "sides": [
+    { "label": "Corn" },
+    { "label": "Potatoes" },
+    { "label": "Boiled Egg" },
+    { "label": "Steamed Rice" }
   ],
   "sauces": [
+    { "label": "The OG Sauce" },
     { "label": "Cajun" },
     { "label": "Garlic Butter" },
-    { "label": "Lemon Pepper" },
-    { "label": "The OG Sauce" }
+    { "label": "Lemon Pepper" }
   ],
   "spiceLevels": [
     { "label": "Mild" },
@@ -22,12 +29,34 @@
     { "label": "Hot" },
     { "label": "Extra Hot" }
   ],
+  "premiumAddOnPrice": 5.99,
+  "premiumAddOns": [
+    { "label": "Okra" },
+    { "label": "Noodles" },
+    { "label": "Broccoli" },
+    { "label": "Sausage (Chicken)" }
+  ],
+  "specialsNote": "Comes with 2 sides",
+  "specials": [
+    { "label": "Lobster", "price": 55.99, "image": "/gallery/new/boil-09.jpg" },
+    { "label": "King Crab Legs", "price": 85.99, "image": "/gallery/new/boil-10.jpg" },
+    { "label": "Dungeness Crab", "price": 55.99, "image": "/gallery/new/boil-21.jpg" }
+  ],
   "menuExtras": [
     { "label": "Calamari", "price": 15.99 },
-    { "label": "Shrimp Tempura", "price": 15.99 },
     { "label": "Lobster Sandwich", "price": 17.99 },
+    { "label": "Shrimp Tempura", "price": 15.99 },
     { "label": "Garlic Bread", "price": 6.99, "detail": "3 pieces" },
     { "label": "Fried Rice", "price": 18.99, "detail": "Seafood, chicken, or sausage" }
   ],
-  "friedRiceChoices": ["Seafood", "Chicken", "Sausage"]
+  "friedRiceChoices": ["Seafood", "Chicken", "Sausage"],
+  "comboPrice": 1.5,
+  "comboDrinks": [
+    { "label": "Coca Cola" },
+    { "label": "Diet Coke" },
+    { "label": "Ginger Ale" },
+    { "label": "Fanta" },
+    { "label": "Sprite" },
+    { "label": "Water Bottle" }
+  ]
 }

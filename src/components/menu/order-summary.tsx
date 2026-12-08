@@ -25,7 +25,7 @@ export function OrderSummary() {
           initial={{ opacity: 0, height: 0 }}
           animate={{ opacity: 1, height: "auto" }}
           exit={{ opacity: 0, height: 0 }}
-          className="mt-10 overflow-hidden rounded-2xl bg-ink p-6 text-white"
+          className="mt-10 overflow-hidden rounded-2xl border-2 border-accent bg-card p-6 text-white"
         >
           <p className="mb-3 font-heading text-xl uppercase">
             Your Order
@@ -38,7 +38,7 @@ export function OrderSummary() {
           <div className="flex flex-wrap gap-3">
             <a
               href={`tel:${siteConfig.phone}`}
-              className="flex items-center gap-1.5 rounded-full bg-red px-5 py-2.5 text-sm font-semibold text-white hover:bg-red-dark"
+              className="flex items-center gap-1.5 rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-black hover:bg-accent-dark"
             >
               <Phone size={15} /> Call to Order
             </a>

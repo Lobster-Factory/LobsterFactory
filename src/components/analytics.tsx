@@ -132,7 +132,7 @@ export function Analytics() {
             <button
               type="button"
               onClick={() => choose("granted")}
-              className="rounded-full bg-red px-4 py-2 font-semibold text-white hover:bg-red-dark"
+              className="rounded-full bg-accent px-4 py-2 font-semibold text-black hover:bg-accent-dark"
             >
               Accept
             </button>

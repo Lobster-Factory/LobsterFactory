@@ -131,7 +131,7 @@ const jsonLd = {
       {
         "@type": "MenuSection",
         name: "Seafood Boils",
-        description: "Every bucket comes with corn and potatoes. Choose your sauce and heat.",
+        description: "Every bucket comes with two sides. Choose your sauce and spice level.",
         hasMenuItem: boilProteins.map(toMenuItem),
       },
       {

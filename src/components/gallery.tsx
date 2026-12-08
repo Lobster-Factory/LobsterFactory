@@ -23,7 +23,9 @@ export function Gallery() {
     <section id="gallery" className="py-16 sm:py-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
-          <h2 className="text-4xl uppercase text-ink sm:text-5xl">Gallery</h2>
+          <h2 className="text-4xl uppercase text-ink sm:text-5xl">
+            Fresh <span className="text-accent">Catch</span>
+          </h2>
           <div className="flex gap-3">
             <a
               href={siteConfig.social.instagram}

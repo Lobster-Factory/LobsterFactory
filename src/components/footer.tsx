@@ -3,7 +3,7 @@ import { siteConfig } from "@/lib/site";
 
 export function Footer() {
   return (
-    <footer className="bg-ink py-10 text-white/80">
+    <footer className="border-t border-line bg-black py-10 text-white/80">
       <div className="mx-auto flex max-w-6xl flex-col gap-6 px-4 sm:flex-row sm:items-center sm:justify-between sm:px-6">
         <div>
           <p className="font-brand text-2xl text-white">{siteConfig.name}</p>
@@ -20,7 +20,7 @@ export function Footer() {
             target="_blank"
             rel="noreferrer noopener"
             aria-label="Instagram"
-            className="flex h-10 w-10 items-center justify-center rounded-full border border-white/30 hover:bg-white hover:text-ink"
+            className="flex h-10 w-10 items-center justify-center rounded-full border border-white/30 hover:bg-white hover:text-black"
           >
             <InstagramIcon className="h-4 w-4" />
           </a>
@@ -29,7 +29,7 @@ export function Footer() {
             target="_blank"
             rel="noreferrer noopener"
             aria-label="TikTok"
-            className="flex h-10 w-10 items-center justify-center rounded-full border border-white/30 hover:bg-white hover:text-ink"
+            className="flex h-10 w-10 items-center justify-center rounded-full border border-white/30 hover:bg-white hover:text-black"
           >
             <TiktokIcon className="h-4 w-4" />
           </a>
