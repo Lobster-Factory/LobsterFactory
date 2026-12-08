@@ -68,6 +68,35 @@ content:
           - { name: heading, label: Heading, type: string }
           - { name: paragraphs, label: Paragraphs, type: text, list: true }
           - { name: signoff, label: Closing line (shown next to the Instagram link), type: string }
+      - name: slides
+        label: Top slideshow photos
+        type: object
+        list: true
+        fields:
+          - { name: image, label: "Photo path (e.g. /gallery/new/boil-09.jpg)", type: string }
+          - { name: caption, label: Dish name, type: string }
+      - name: reviews
+        label: Google reviews panel
+        type: object
+        fields:
+          - { name: rating, label: Google rating (e.g. 4.6), type: number }
+          - { name: count, label: Number of Google reviews, type: number }
+          - { name: url, label: Link to your Google reviews, type: string }
+          - name: items
+            label: Reviews to show (copy real ones from Google)
+            type: object
+            list: true
+            fields:
+              - { name: name, label: "Name (e.g. Wing C.)", type: string }
+              - { name: stars, label: Stars, type: number }
+              - { name: text, label: Review text, type: text }
+      - name: instagramPhotos
+        label: Instagram panel photos
+        type: object
+        list: true
+        fields:
+          - { name: image, label: Photo path, type: string }
+          - { name: caption, label: Dish name, type: string }
       - name: social
         label: Social links
         type: object

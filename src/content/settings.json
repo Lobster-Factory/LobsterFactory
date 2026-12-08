@@ -1,7 +1,7 @@
 {
   "name": "Lobster Factory",
   "tagline": "Boil & Grill",
-  "description": "Fresh seafood boils, mac & cheese, and shareables. Fresh ingredients, bold flavors, your boil your way. Call ahead for takeout.",
+  "description": "Luxury seafood boils at local prices in Toronto. Whole lobster, king crab and Dungeness crab cooked fresh to order in our signature sauces, with two sides in every bucket. Call ahead for takeout.",
   "phone": "+14162059746",
   "phoneDisplay": "(416) 205-9746",
   "smsBody": "Hi! I'd like to place a takeout order at Lobster Factory:",
@@ -10,7 +10,7 @@
     "line1": "335 Yonge St",
     "city": "Toronto",
     "state": "ON",
-    "zip": "",
+    "zip": "M5B 1R7",
     "country": "CA"
   },
   "hours": [
@@ -47,5 +47,111 @@
     "instagram": "https://www.instagram.com/lobsterfactory335/",
     "tiktok": "https://tiktok.com/@lobster.factory",
     "yelp": "https://yelp.com/biz/lobsterfactory"
-  }
+  },
+  "reviews": {
+    "rating": 4.6,
+    "count": 21,
+    "url": "https://maps.google.com/?cid=5809739554096868059",
+    "items": [
+      {
+        "name": "Wing C.",
+        "stars": 5,
+        "text": "For this price, location, and quality, there's really nothing to complain about. The OG Sauce is incredibly flavorful."
+      },
+      {
+        "name": "Bablu Y.",
+        "stars": 5,
+        "text": "Everything was fresh, flavorful, and perfectly cooked. The portions were generous and the service was warm and welcoming."
+      },
+      {
+        "name": "Jody M.",
+        "stars": 5,
+        "text": "Love the taste of everything we ordered: king crab, lobster, headless shrimp."
+      }
+    ]
+  },
+  "slides": [
+    {
+      "image": "/gallery/new/boil-15.jpg",
+      "caption": "Lobster, King Crab & Snow Crab Spread"
+    },
+    {
+      "image": "/gallery/new/boil-09.jpg",
+      "caption": "Lobster Boil"
+    },
+    {
+      "image": "/gallery/new/boil-22.jpg",
+      "caption": "King Crab Legs Boil"
+    },
+    {
+      "image": "/gallery/new/boil-21.jpg",
+      "caption": "Dungeness Crab Boil"
+    },
+    {
+      "image": "/gallery/new/boil-16.jpg",
+      "caption": "Snow Crab Legs Boil"
+    },
+    {
+      "image": "/gallery/new/boil-19.jpg",
+      "caption": "Shrimp, Clams & Mussels Boil"
+    },
+    {
+      "image": "/gallery/new/boil-12.jpg",
+      "caption": "Shrimp Boil"
+    },
+    {
+      "image": "/gallery/new/boil-07.jpg",
+      "caption": "Mussels Boil"
+    },
+    {
+      "image": "/gallery/new/boil-14.jpg",
+      "caption": "Clams Boil"
+    },
+    {
+      "image": "/gallery/new/boil-20.jpg",
+      "caption": "Chicken Slices Boil"
+    },
+    {
+      "image": "/gallery/new/boil-18.jpg",
+      "caption": "Shrimp Fried Rice"
+    }
+  ],
+  "instagramPhotos": [
+    {
+      "image": "/gallery/new/boil-11.jpg",
+      "caption": "Lobster, King Crab & Snow Crab Spread"
+    },
+    {
+      "image": "/gallery/new/boil-01.jpg",
+      "caption": "Lobster Boil"
+    },
+    {
+      "image": "/gallery/new/boil-10.jpg",
+      "caption": "King Crab Legs Boil"
+    },
+    {
+      "image": "/gallery/new/boil-13.jpg",
+      "caption": "Dungeness Crab Boil"
+    },
+    {
+      "image": "/gallery/new/boil-08.jpg",
+      "caption": "Shrimp, Clams & Mussels Boil"
+    },
+    {
+      "image": "/gallery/new/boil-05.jpg",
+      "caption": "Snow Crab Legs Boil"
+    },
+    {
+      "image": "/gallery/new/boil-23.jpg",
+      "caption": "Shrimp Boil"
+    },
+    {
+      "image": "/gallery/new/boil-03.jpg",
+      "caption": "Clams Boil"
+    },
+    {
+      "image": "/gallery/new/boil-04.jpg",
+      "caption": "Mussels Boil"
+    }
+  ]
 }

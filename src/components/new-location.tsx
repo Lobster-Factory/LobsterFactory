@@ -6,7 +6,7 @@ export function NewLocation() {
   if (!newLocation.enabled) return null;
 
   return (
-    <section aria-labelledby="new-location-heading" className="px-4 sm:px-6">
+    <section aria-labelledby="new-location-heading" className="px-4 pt-10 sm:px-6">
       <div className="mx-auto flex max-w-6xl flex-col gap-4 rounded-2xl bg-hot px-6 py-6 text-white sm:flex-row sm:items-center sm:justify-between sm:px-8">
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/80">

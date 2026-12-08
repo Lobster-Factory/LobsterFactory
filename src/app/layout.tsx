@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Oswald, Rye } from "next/font/google";
+import { Inter, Oswald, Playfair_Display, Rye } from "next/font/google";
 import "./globals.css";
 import { siteConfig } from "@/lib/site";
 import { boilProteins, menuExtras } from "@/data/menu";
@@ -16,12 +16,18 @@ const oswald = Oswald({
   variable: "--font-oswald",
 });
 
+const playfair = Playfair_Display({
+  subsets: ["latin"],
+  style: ["italic"],
+  variable: "--font-playfair",
+});
+
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
 });
 
-const defaultTitle = `${siteConfig.name} | ${siteConfig.tagline}`;
+const defaultTitle = `${siteConfig.name} | Luxury Seafood Boils at Local Prices, Toronto`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -40,6 +46,9 @@ export const metadata: Metadata = {
     "cajun seafood",
     "takeout seafood",
     "seafood restaurant Toronto",
+    "affordable seafood Toronto",
+    "best seafood boil downtown Toronto",
+    "local seafood restaurant",
   ],
   alternates: { canonical: "/" },
   openGraph: {
@@ -148,7 +157,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en-CA"
-      className={`${rye.variable} ${oswald.variable} ${inter.variable} h-full antialiased`}
+      className={`${rye.variable} ${oswald.variable} ${inter.variable} ${playfair.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col bg-paper text-ink">
         {children}

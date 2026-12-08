@@ -29,6 +29,7 @@
   --font-brand: var(--font-rye);
   --font-heading: var(--font-oswald);
   --font-sans: var(--font-inter);
+  --font-serif: var(--font-playfair);
 }
 
 html {
