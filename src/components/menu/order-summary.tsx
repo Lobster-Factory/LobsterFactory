@@ -4,6 +4,7 @@ import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { ClipboardCopy, Phone } from "lucide-react";
 import { siteConfig } from "@/lib/site";
+import { DeliveryLinks } from "@/components/delivery-links";
 import { useOrder } from "./order-context";
 
 export function OrderSummary() {
@@ -50,6 +51,7 @@ export function OrderSummary() {
               <ClipboardCopy size={15} /> {copied ? "Copied!" : "Copy"}
             </button>
           </div>
+          <DeliveryLinks className="mt-4" />
         </motion.div>
       )}
     </AnimatePresence>
