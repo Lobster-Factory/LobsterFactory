@@ -1,0 +1,113 @@
+# Pages CMS configuration — edit restaurant info and menu at https://app.pagescms.org
+# (sign in with GitHub, open Lobster-Factory/LobsterFactory). Saving commits to main and the site redeploys in ~2 minutes.
+content:
+  - name: settings
+    label: Restaurant info
+    type: file
+    path: src/content/settings.json
+    format: json
+    fields:
+      - name: name
+        label: Restaurant name
+        type: string
+        required: true
+      - name: tagline
+        label: Tagline
+        type: string
+      - name: description
+        label: Short description (shown in Google results and link previews)
+        type: text
+      - name: phone
+        label: Phone for call/text links (format +14165551234)
+        type: string
+        required: true
+      - name: phoneDisplay
+        label: Phone as shown on the site
+        type: string
+      - name: smsBody
+        label: Pre-filled text message for orders
+        type: string
+      - name: email
+        label: Email
+        type: string
+      - name: statusNote
+        label: Status note (e.g. "Dine-in coming soon"; leave empty to hide)
+        type: string
+      - name: address
+        label: Address
+        type: object
+        fields:
+          - { name: line1, label: Street, type: string, required: true }
+          - { name: neighbourhood, label: Neighbourhood / intersection, type: string }
+          - { name: city, label: City, type: string }
+          - { name: state, label: Province, type: string }
+          - { name: zip, label: Postal code, type: string }
+          - { name: country, label: Country code, type: string }
+      - name: announcement
+        label: Announcement bar (top of the page)
+        type: object
+        fields:
+          - { name: enabled, label: Show the bar, type: boolean }
+          - { name: text, label: Message, type: string }
+          - { name: linkLabel, label: Link text, type: string }
+          - { name: linkHref, label: Link (e.g. #visit or #menu), type: string }
+      - name: hours
+        label: Opening hours
+        type: object
+        list: true
+        fields:
+          - { name: label, label: "Label shown on site (e.g. Monday – Friday)", type: string }
+          - name: days
+            label: Days
+            type: select
+            options:
+              multiple: true
+              values: [Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday]
+          - { name: opens, label: "Opens (24h, e.g. 17:00)", type: string }
+          - { name: closes, label: "Closes (24h, e.g. 23:00; midnight = 00:00)", type: string }
+      - name: social
+        label: Social links
+        type: object
+        fields:
+          - { name: instagram, label: Instagram, type: string }
+          - { name: tiktok, label: TikTok, type: string }
+          - { name: yelp, label: Yelp, type: string }
+
+  - name: menu
+    label: Menu & prices
+    type: file
+    path: src/content/menu.json
+    format: json
+    fields:
+      - name: boilProteins
+        label: Boil buckets
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Item, type: string, required: true }
+          - { name: price, label: Price ($), type: number }
+          - { name: detail, label: Note, type: string }
+      - name: sauces
+        label: Sauces
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Sauce, type: string, required: true }
+      - name: spiceLevels
+        label: Spice levels
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Level, type: string, required: true }
+      - name: menuExtras
+        label: Sides & shareables
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Item, type: string, required: true }
+          - { name: price, label: Price ($), type: number }
+          - { name: detail, label: Note, type: string }
+      - name: friedRiceChoices
+        label: Fried rice choices
+        type: string
+        list: true

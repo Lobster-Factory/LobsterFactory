@@ -57,6 +57,10 @@ export function Hero() {
         <p className="mx-auto mt-6 max-w-lg text-lg font-light tracking-wide text-brand-tan">
           Fresh ingredients. Bold flavors. Your boil, your way.
         </p>
+        <p className="mx-auto mt-3 text-sm uppercase tracking-[0.25em] text-brand-gold-light">
+          Seafood boils at {siteConfig.address.neighbourhood}, {siteConfig.address.city}
+          {siteConfig.statusNote ? ` · ${siteConfig.statusNote}` : ""}
+        </p>
         <div className="mt-9 flex flex-wrap justify-center gap-4">
           <a
             href="#menu"
