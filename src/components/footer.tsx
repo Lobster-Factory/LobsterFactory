@@ -1,21 +1,43 @@
+import { InstagramIcon, TiktokIcon } from "@/components/icons";
 import { siteConfig } from "@/lib/site";
 
 export function Footer() {
   return (
-    <footer className="border-t-2 border-brand-gold/60 bg-brand-charcoal py-8">
-      <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-6 sm:flex-row">
-        <div className="flex flex-col items-center leading-tight sm:items-start">
-          <strong className="font-display text-lg text-brand-cream">
-            {siteConfig.name}
-          </strong>
-          <span className="text-[0.65rem] uppercase tracking-[0.3em] text-brand-gold-light">
-            {siteConfig.tagline}
-          </span>
+    <footer className="bg-ink py-10 text-white/80">
+      <div className="mx-auto flex max-w-6xl flex-col gap-6 px-4 sm:flex-row sm:items-center sm:justify-between sm:px-6">
+        <div>
+          <p className="font-brand text-2xl text-white">{siteConfig.name}</p>
+          <p className="mt-1 text-sm">
+            {siteConfig.fullAddress} ·{" "}
+            <a href={`tel:${siteConfig.phone}`} className="hover:text-white">
+              {siteConfig.phoneDisplay}
+            </a>
+          </p>
         </div>
-        <p className="text-sm text-brand-tan">
-          &copy; {new Date().getFullYear()} {siteConfig.name}. All rights reserved.
-        </p>
+        <div className="flex items-center gap-3">
+          <a
+            href={siteConfig.social.instagram}
+            target="_blank"
+            rel="noreferrer noopener"
+            aria-label="Instagram"
+            className="flex h-10 w-10 items-center justify-center rounded-full border border-white/30 hover:bg-white hover:text-ink"
+          >
+            <InstagramIcon className="h-4 w-4" />
+          </a>
+          <a
+            href={siteConfig.social.tiktok}
+            target="_blank"
+            rel="noreferrer noopener"
+            aria-label="TikTok"
+            className="flex h-10 w-10 items-center justify-center rounded-full border border-white/30 hover:bg-white hover:text-ink"
+          >
+            <TiktokIcon className="h-4 w-4" />
+          </a>
+        </div>
       </div>
+      <p className="mx-auto mt-8 max-w-6xl px-4 text-xs text-white/50 sm:px-6">
+        &copy; {new Date().getFullYear()} {siteConfig.name}. Thank you for supporting local.
+      </p>
     </footer>
   );
 }

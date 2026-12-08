@@ -115,7 +115,7 @@ export function Analytics() {
         <div
           role="dialog"
           aria-label="Cookie notice"
-          className="fixed inset-x-4 bottom-4 z-[60] mx-auto max-w-xl rounded-xl border border-brand-gold/60 bg-brand-charcoal p-4 text-sm text-brand-tan shadow-2xl sm:flex sm:items-center sm:gap-4"
+          className="fixed inset-x-4 bottom-4 z-[60] mx-auto max-w-xl rounded-2xl border border-line bg-card p-4 text-sm text-ink shadow-2xl sm:flex sm:items-center sm:gap-4"
         >
           <p className="mb-3 sm:mb-0">
             We use cookies to see how many people visit and what they look at, so we can
@@ -125,14 +125,14 @@ export function Analytics() {
             <button
               type="button"
               onClick={() => choose("denied")}
-              className="rounded-md border border-brand-gold/60 px-4 py-2 font-semibold uppercase tracking-wide text-brand-gold-light hover:bg-brand-black"
+              className="rounded-full border border-line px-4 py-2 font-semibold text-ink hover:border-ink"
             >
               Decline
             </button>
             <button
               type="button"
               onClick={() => choose("granted")}
-              className="rounded-md bg-brand-red px-4 py-2 font-semibold uppercase tracking-wide text-brand-cream hover:bg-brand-red-dark"
+              className="rounded-full bg-red px-4 py-2 font-semibold text-white hover:bg-red-dark"
             >
               Accept
             </button>

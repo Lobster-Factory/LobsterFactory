@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Rye, Oswald } from "next/font/google";
+import { Inter, Oswald, Rye } from "next/font/google";
 import "./globals.css";
 import { siteConfig } from "@/lib/site";
 import { boilProteins, menuExtras } from "@/data/menu";
@@ -14,6 +14,11 @@ const rye = Rye({
 const oswald = Oswald({
   subsets: ["latin"],
   variable: "--font-oswald",
+});
+
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-inter",
 });
 
 const defaultTitle = `${siteConfig.name} | ${siteConfig.tagline}`;
@@ -143,9 +148,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en-CA"
-      className={`${rye.variable} ${oswald.variable} h-full antialiased`}
+      className={`${rye.variable} ${oswald.variable} ${inter.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-brand-black">
+      <body className="flex min-h-full flex-col bg-paper text-ink">
         {children}
         <script
           type="application/ld+json"

@@ -25,12 +25,12 @@ export function OrderSummary() {
           initial={{ opacity: 0, height: 0 }}
           animate={{ opacity: 1, height: "auto" }}
           exit={{ opacity: 0, height: 0 }}
-          className="mt-10 overflow-hidden rounded-xl border border-brand-gold/40 bg-brand-cream/5 p-6"
+          className="mt-10 overflow-hidden rounded-2xl bg-ink p-6 text-white"
         >
-          <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-brand-gold-light">
+          <p className="mb-3 font-heading text-xl uppercase">
             Your Order
           </p>
-          <ul className="mb-5 space-y-1 text-sm text-brand-tan">
+          <ul className="mb-5 space-y-1 text-sm text-white/80">
             {lines.map((line, i) => (
               <li key={i}>{line}</li>
             ))}
@@ -38,14 +38,14 @@ export function OrderSummary() {
           <div className="flex flex-wrap gap-3">
             <a
               href={`tel:${siteConfig.phone}`}
-              className="flex items-center gap-1.5 rounded-md bg-brand-red px-5 py-2.5 text-sm font-semibold uppercase tracking-wide text-brand-cream"
+              className="flex items-center gap-1.5 rounded-full bg-red px-5 py-2.5 text-sm font-semibold text-white hover:bg-red-dark"
             >
               <Phone size={15} /> Call to Order
             </a>
             <button
               type="button"
               onClick={handleCopy}
-              className="flex items-center gap-1.5 rounded-md border border-brand-gold/40 px-5 py-2.5 text-sm font-semibold uppercase tracking-wide text-brand-tan"
+              className="flex items-center gap-1.5 rounded-full border border-white/40 px-5 py-2.5 text-sm font-semibold text-white hover:bg-white/10"
             >
               <ClipboardCopy size={15} /> {copied ? "Copied!" : "Copy"}
             </button>

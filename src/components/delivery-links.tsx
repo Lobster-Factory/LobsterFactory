@@ -18,7 +18,7 @@ export function DeliveryLinks({ className = "" }: { className?: string }) {
           href={siteConfig.delivery[s.key]}
           target="_blank"
           rel="noreferrer noopener"
-          className={`rounded-md px-6 py-3 text-sm font-bold uppercase tracking-wider shadow-[0_5px_0_rgba(0,0,0,0.3)] transition hover:-translate-y-0.5 ${s.className}`}
+          className={`rounded-full px-6 py-3 text-sm font-semibold transition ${s.className}`}
         >
           Order on {s.label}
         </a>

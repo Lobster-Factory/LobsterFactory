@@ -25,10 +25,10 @@ function Pill({
       type="button"
       onClick={onClick}
       aria-pressed={active}
-      className={`flex items-center gap-1.5 rounded-full border px-4 py-2 text-sm transition ${
+      className={`flex items-center gap-1.5 rounded-full border px-4 py-2 text-sm font-medium transition ${
         active
-          ? "border-brand-red bg-brand-red text-brand-cream shadow-md"
-          : "border-brand-gold/30 bg-brand-cream/5 text-brand-tan hover:border-brand-gold"
+          ? "border-red bg-red text-white"
+          : "border-line bg-card text-ink hover:border-ink"
       }`}
     >
       {active && <Check size={13} />}
@@ -94,8 +94,8 @@ export function BoilBuilder() {
     <div>
       <div className="grid gap-10 lg:grid-cols-[1.4fr_1fr]">
         <div className="lg:row-span-2">
-          <h4 className="mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-wider text-brand-gold-light">
-            <span className="flex h-6 w-6 items-center justify-center rounded-full bg-brand-red text-xs text-brand-cream">
+          <h4 className="mb-4 flex items-center gap-2 text-xl uppercase text-ink">
+            <span className="flex h-7 w-7 items-center justify-center rounded-full bg-red text-sm text-white">
               1
             </span>
             Pick Your Bucket
@@ -109,31 +109,31 @@ export function BoilBuilder() {
                   type="button"
                   aria-pressed={active}
                   onClick={() => setProtein(active ? null : item.label)}
-                  className={`flex min-h-16 items-center justify-between rounded-md border px-4 py-3 text-left transition ${
+                  className={`flex min-h-16 items-center justify-between rounded-xl border px-4 py-3 text-left transition ${
                     active
-                      ? "border-brand-red bg-brand-red/20"
-                      : "border-brand-gold/25 bg-brand-black/25 hover:border-brand-gold"
+                      ? "border-red bg-red/5 ring-1 ring-red"
+                      : "border-line bg-paper hover:border-ink"
                   }`}
                 >
-                  <span className="flex items-center gap-2 text-sm font-semibold uppercase text-brand-cream">
-                    {active && <Check size={15} className="text-brand-red" />}
+                  <span className="flex items-center gap-2 font-semibold text-ink">
+                    {active && <Check size={15} className="text-red" />}
                     {item.label}
                   </span>
-                  <span className="text-lg font-semibold text-brand-gold-light">
+                  <span className="font-semibold text-red">
                     ${item.price?.toFixed(2)}
                   </span>
                 </button>
               );
             })}
           </div>
-          <p className="mt-3 text-xs uppercase tracking-wide text-brand-tan/70">
+          <p className="mt-3 text-sm text-muted">
             Every bucket is served with corn and potatoes
           </p>
         </div>
 
         <div>
-          <h4 className="mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-wider text-brand-gold-light">
-            <span className="flex h-6 w-6 items-center justify-center rounded-full bg-brand-red text-xs text-brand-cream">
+          <h4 className="mb-4 flex items-center gap-2 text-xl uppercase text-ink">
+            <span className="flex h-7 w-7 items-center justify-center rounded-full bg-red text-sm text-white">
               2
             </span>
             Choose Your Sauce
@@ -152,8 +152,8 @@ export function BoilBuilder() {
         </div>
 
         <div>
-          <h4 className="mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-wider text-brand-gold-light">
-            <span className="flex h-6 w-6 items-center justify-center rounded-full bg-brand-red text-xs text-brand-cream">
+          <h4 className="mb-4 flex items-center gap-2 text-xl uppercase text-ink">
+            <span className="flex h-7 w-7 items-center justify-center rounded-full bg-red text-sm text-white">
               3
             </span>
             Pick Your Heat
@@ -172,9 +172,9 @@ export function BoilBuilder() {
 
       </div>
 
-      <div className="mt-10 border-t border-brand-gold/25 pt-8">
-        <h4 className="mb-4 text-sm font-semibold uppercase tracking-wider text-brand-gold-light">
-          More On The Menu
+      <div className="mt-10 border-t border-line pt-8">
+        <h4 className="mb-4 text-xl uppercase text-ink">
+          Sides &amp; Shareables
         </h4>
         <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-5">
           {menuExtras.map((item) => {
@@ -185,20 +185,20 @@ export function BoilBuilder() {
                 type="button"
                 aria-pressed={active}
                 onClick={() => toggleExtra(item.label)}
-                className={`min-h-24 rounded-md border p-3 text-left transition ${
+                className={`min-h-24 rounded-xl border p-4 text-left transition ${
                   active
-                    ? "border-brand-red bg-brand-red/20"
-                    : "border-brand-gold/25 bg-brand-black/25 hover:border-brand-gold"
+                    ? "border-red bg-red/5 ring-1 ring-red"
+                    : "border-line bg-paper hover:border-ink"
                 }`}
               >
-                <span className="flex items-center gap-2 text-sm font-semibold uppercase text-brand-cream">
-                  {active && <Check size={14} className="text-brand-red" />}
+                <span className="flex items-center gap-2 font-semibold text-ink">
+                  {active && <Check size={14} className="text-red" />}
                   {item.label}
                 </span>
                 {item.detail && (
-                  <span className="mt-1 block text-xs text-brand-tan/70">{item.detail}</span>
+                  <span className="mt-1 block text-sm text-muted">{item.detail}</span>
                 )}
-                <span className="mt-2 block text-lg font-semibold text-brand-gold-light">
+                <span className="mt-2 block font-semibold text-red">
                   ${item.price?.toFixed(2)}
                 </span>
               </button>
@@ -207,7 +207,7 @@ export function BoilBuilder() {
         </div>
         {extras.includes("Fried Rice") && (
           <div className="mt-4 flex flex-wrap items-center gap-2">
-            <span className="mr-2 text-xs font-semibold uppercase tracking-wider text-brand-tan">
+            <span className="mr-2 text-sm font-semibold text-muted">
               Fried Rice Choice
             </span>
             {friedRiceChoices.map((choice) => (
