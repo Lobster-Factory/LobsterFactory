@@ -1,6 +1,7 @@
-import { Clock, Mail, MapPin, Navigation, Phone, UtensilsCrossed } from "lucide-react";
+import { Clock, Mail, MapPin, Navigation, Phone } from "lucide-react";
 import { InstagramIcon, TiktokIcon } from "@/components/icons";
 import { siteConfig } from "@/lib/site";
+import { DeliveryLinks } from "@/components/delivery-links";
 
 export function Visit() {
   return (
@@ -10,32 +11,15 @@ export function Visit() {
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.4em] text-brand-gold-light">
             Visit Us
           </p>
-          <h2 className="mb-4 text-4xl text-brand-cream md:text-5xl">
+          <h2 className="mb-8 text-4xl text-brand-cream md:text-5xl">
             Get Your Boil On
           </h2>
-          <p className="mb-8 text-lg text-brand-tan">
-            Find us at our new restaurant at {siteConfig.address.neighbourhood},{" "}
-            {siteConfig.address.city}.
-          </p>
 
           <ul className="mb-8 space-y-4 text-brand-tan">
             <li className="flex items-start gap-3">
               <MapPin size={18} className="mt-1 shrink-0 text-brand-red" />
-              <address className="not-italic">
-                {siteConfig.fullAddress}
-                <span className="block text-sm text-brand-gold-light">
-                  {siteConfig.address.neighbourhood}
-                </span>
-              </address>
+              <address className="not-italic">{siteConfig.fullAddress}</address>
             </li>
-            {siteConfig.statusNote && (
-              <li className="flex items-start gap-3">
-                <UtensilsCrossed size={18} className="mt-1 shrink-0 text-brand-red" />
-                <span className="rounded-full border border-brand-gold/60 px-3 py-0.5 text-sm font-semibold uppercase tracking-wider text-brand-gold-light">
-                  {siteConfig.statusNote}
-                </span>
-              </li>
-            )}
             <li className="flex items-start gap-3">
               <Clock size={18} className="mt-1 shrink-0 text-brand-red" />
               <span className="space-y-0.5">
@@ -97,6 +81,7 @@ export function Visit() {
               <Navigation size={16} /> Get Directions
             </a>
           </div>
+          <DeliveryLinks className="mt-5" />
         </div>
 
         <div className="overflow-hidden rounded-xl border-2 border-brand-gold/50 shadow-lg">

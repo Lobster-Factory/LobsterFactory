@@ -30,41 +30,36 @@ content:
       - name: email
         label: Email
         type: string
-      - name: statusNote
-        label: Status note (e.g. "Dine-in coming soon"; leave empty to hide)
-        type: string
       - name: address
         label: Address
         type: object
         fields:
           - { name: line1, label: Street, type: string, required: true }
-          - { name: neighbourhood, label: Neighbourhood / intersection, type: string }
           - { name: city, label: City, type: string }
           - { name: state, label: Province, type: string }
           - { name: zip, label: Postal code, type: string }
           - { name: country, label: Country code, type: string }
-      - name: announcement
-        label: Announcement bar (top of the page)
-        type: object
-        fields:
-          - { name: enabled, label: Show the bar, type: boolean }
-          - { name: text, label: Message, type: string }
-          - { name: linkLabel, label: Link text, type: string }
-          - { name: linkHref, label: Link (e.g. #visit or #menu), type: string }
       - name: hours
         label: Opening hours
         type: object
         list: true
         fields:
-          - { name: label, label: "Label shown on site (e.g. Monday – Friday)", type: string }
-          - name: days
-            label: Days
-            type: select
-            options:
-              multiple: true
-              values: [Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday]
-          - { name: opens, label: "Opens (24h, e.g. 17:00)", type: string }
-          - { name: closes, label: "Closes (24h, e.g. 23:00; midnight = 00:00)", type: string }
+          - { name: day, label: "Days (e.g. Monday – Friday)", type: string }
+          - { name: time, label: "Hours (e.g. 5 PM – 11 PM)", type: string }
+      - name: delivery
+        label: Delivery apps (leave empty to hide the button)
+        type: object
+        fields:
+          - { name: ubereats, label: Uber Eats store link, type: string }
+          - { name: doordash, label: DoorDash store link, type: string }
+      - name: newLocation
+        label: New location pane ("Dine-in coming soon")
+        type: object
+        fields:
+          - { name: enabled, label: Show the pane, type: boolean }
+          - { name: heading, label: Heading, type: string }
+          - { name: text, label: Message, type: text }
+          - { name: address, label: New address, type: string }
       - name: social
         label: Social links
         type: object

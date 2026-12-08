@@ -8,27 +8,27 @@ import { siteConfig } from "@/lib/site";
 import { withBasePath } from "@/lib/base-path";
 
 const posts = [
-  { src: "/gallery/new/boil-01.jpg", caption: "Whole lobster boil" },
-  { src: "/gallery/new/boil-04.jpg", caption: "Garlic butter mussels" },
-  { src: "/gallery/new/boil-05.jpg", caption: "Snow crab boil" },
-  { src: "/gallery/new/boil-06.jpg", caption: "Cajun shrimp boil" },
-  { src: "/gallery/new/boil-08.jpg", caption: "Loaded seafood boil" },
-  { src: "/gallery/new/boil-10.jpg", caption: "King crab legs" },
-  { src: "/gallery/new/boil-11.jpg", caption: "Lobster Factory feast" },
-  { src: "/gallery/new/boil-13.jpg", caption: "Dungeness crab boil" },
-  { src: "/gallery/new/boil-17.jpg", caption: "Chicken boil" },
-  { src: "/gallery/new/boil-18.jpg", caption: "Shrimp fried rice" },
-  { src: "/gallery/new/boil-19.jpg", caption: "Mixed seafood boil" },
-  { src: "/gallery/new/boil-21.jpg", caption: "Dungeness crab platter" },
-  { src: "/gallery/new/boil-02.jpg", caption: "Clams in house sauce" },
-  { src: "/gallery/new/boil-07.jpg", caption: "Mussels and vegetables" },
-  { src: "/gallery/new/boil-09.jpg", caption: "Lobster boil platter" },
-  { src: "/gallery/new/boil-12.jpg", caption: "Shrimp and corn boil" },
-  { src: "/gallery/new/boil-14.jpg", caption: "Clam boil platter" },
-  { src: "/gallery/new/boil-15.jpg", caption: "Seafood feast" },
-  { src: "/gallery/new/boil-16.jpg", caption: "Snow crab platter" },
-  { src: "/gallery/new/boil-20.jpg", caption: "Chicken and vegetable boil" },
-  { src: "/gallery/new/boil-22.jpg", caption: "King crab platter" },
+  { src: "/gallery/new/boil-01.jpg", caption: "Lobster Boil" },
+  { src: "/gallery/new/boil-04.jpg", caption: "Mussels Boil" },
+  { src: "/gallery/new/boil-05.jpg", caption: "Snow Crab Legs Boil" },
+  { src: "/gallery/new/boil-06.jpg", caption: "Shrimp Boil" },
+  { src: "/gallery/new/boil-08.jpg", caption: "Shrimp, Clams & Mussels Boil" },
+  { src: "/gallery/new/boil-10.jpg", caption: "King Crab Legs Boil" },
+  { src: "/gallery/new/boil-11.jpg", caption: "Lobster, King Crab & Snow Crab Spread" },
+  { src: "/gallery/new/boil-13.jpg", caption: "Dungeness Crab Boil" },
+  { src: "/gallery/new/boil-17.jpg", caption: "Chicken Slices Boil" },
+  { src: "/gallery/new/boil-18.jpg", caption: "Shrimp Fried Rice" },
+  { src: "/gallery/new/boil-19.jpg", caption: "Shrimp, Clams & Mussels Boil" },
+  { src: "/gallery/new/boil-21.jpg", caption: "Dungeness Crab Boil" },
+  { src: "/gallery/new/boil-02.jpg", caption: "Clams Boil" },
+  { src: "/gallery/new/boil-07.jpg", caption: "Mussels Boil" },
+  { src: "/gallery/new/boil-09.jpg", caption: "Lobster Boil" },
+  { src: "/gallery/new/boil-12.jpg", caption: "Shrimp Boil" },
+  { src: "/gallery/new/boil-14.jpg", caption: "Clams Boil" },
+  { src: "/gallery/new/boil-15.jpg", caption: "Lobster, King Crab & Snow Crab Spread" },
+  { src: "/gallery/new/boil-16.jpg", caption: "Snow Crab Legs Boil" },
+  { src: "/gallery/new/boil-20.jpg", caption: "Chicken Slices Boil" },
+  { src: "/gallery/new/boil-22.jpg", caption: "King Crab Legs Boil" },
 ];
 
 function GalleryTile({
@@ -43,7 +43,7 @@ function GalleryTile({
   const [failed, setFailed] = useState(false);
 
   return (
-    <motion.div
+    <motion.figure
       initial={{ opacity: 0, scale: 0.9 }}
       whileInView={{ opacity: 1, scale: 1 }}
       viewport={{ once: true, amount: 0.4 }}
@@ -52,21 +52,26 @@ function GalleryTile({
       className="relative aspect-[5/4] overflow-hidden rounded-lg border border-brand-gold/40 bg-gradient-to-br from-brand-black to-brand-red/20"
     >
       {!failed ? (
-        <Image
-          src={withBasePath(src)}
-          alt={caption}
-          fill
-          sizes="(min-width: 640px) 33vw, 50vw"
-          className="object-cover"
-          onError={() => setFailed(true)}
-        />
+        <>
+          <Image
+            src={withBasePath(src)}
+            alt={caption}
+            fill
+            sizes="(min-width: 640px) 33vw, 50vw"
+            className="object-cover"
+            onError={() => setFailed(true)}
+          />
+          <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-brand-black/90 via-brand-black/60 to-transparent px-3 pb-2.5 pt-8 text-sm font-semibold tracking-wide text-brand-cream sm:text-base">
+            {caption}
+          </figcaption>
+        </>
       ) : (
         <div className="flex h-full flex-col items-center justify-center gap-2 px-3 text-center">
           <span className="text-3xl">🦞</span>
           <span className="text-xs text-brand-tan">{caption}</span>
         </div>
       )}
-    </motion.div>
+    </motion.figure>
   );
 }
 
@@ -87,7 +92,7 @@ export function Gallery() {
         <div className="grid grid-cols-2 gap-4 sm:grid-cols-3">
           {posts.map((post, i) => (
             <GalleryTile
-              key={post.caption}
+              key={post.src}
               src={post.src}
               caption={post.caption}
               delay={i * 0.07}

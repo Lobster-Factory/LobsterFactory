@@ -55,6 +55,8 @@ function eventForLink(href: string): { name: string; params?: Record<string, str
   if (href.startsWith("sms:")) return { name: "click_text_order" };
   if (href.startsWith("mailto:")) return { name: "click_email" };
   if (href.includes("google.com/maps/dir")) return { name: "get_directions" };
+  if (href.includes("ubereats.com")) return { name: "click_delivery", params: { service: "uber_eats" } };
+  if (href.includes("doordash.com")) return { name: "click_delivery", params: { service: "doordash" } };
   if (/instagram\.com|tiktok\.com|yelp\.com/.test(href)) {
     return { name: "click_social", params: { link_url: href } };
   }

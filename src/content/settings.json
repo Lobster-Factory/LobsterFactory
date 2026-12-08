@@ -1,40 +1,38 @@
 {
   "name": "Lobster Factory",
   "tagline": "Boil & Grill",
-  "description": "Seafood boils, lobster, crab legs, shrimp and shareables at Yonge & Sheppard in Toronto. Fresh ingredients, bold flavours, your boil your way. Call ahead for takeout. Dine-in coming soon.",
+  "description": "Fresh seafood boils, mac & cheese, and shareables. Fresh ingredients, bold flavors, your boil your way. Call ahead for takeout.",
   "phone": "+14162059746",
   "phoneDisplay": "(416) 205-9746",
   "smsBody": "Hi! I'd like to place a takeout order at Lobster Factory:",
   "email": "lobsterfactory5@gmail.com",
   "address": {
-    "line1": "4750 Yonge St",
-    "neighbourhood": "Yonge & Sheppard",
+    "line1": "335 Yonge St",
     "city": "Toronto",
     "state": "ON",
     "zip": "",
     "country": "CA"
   },
-  "statusNote": "Dine-in coming soon",
-  "announcement": {
-    "enabled": true,
-    "text": "Our new home: 4750 Yonge St at Yonge & Sheppard. Dine-in coming soon!",
-    "linkLabel": "Get directions",
-    "linkHref": "#visit"
-  },
   "hours": [
     {
-      "label": "Monday – Friday",
-      "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      "opens": "17:00",
-      "closes": "23:00"
+      "day": "Monday – Friday",
+      "time": "5 PM – 11 PM"
     },
     {
-      "label": "Saturday – Sunday",
-      "days": ["Saturday", "Sunday"],
-      "opens": "12:00",
-      "closes": "00:00"
+      "day": "Saturday – Sunday",
+      "time": "12 PM – 12 AM"
     }
   ],
+  "delivery": {
+    "ubereats": "",
+    "doordash": ""
+  },
+  "newLocation": {
+    "enabled": true,
+    "heading": "Dine-In Coming Soon",
+    "text": "We're opening a new Lobster Factory restaurant with dine-in seating. Stay tuned for the grand opening!",
+    "address": "4750 Yonge St, Toronto (Yonge & Sheppard)"
+  },
   "social": {
     "instagram": "https://www.instagram.com/lobsterfactory335/",
     "tiktok": "https://tiktok.com/@lobster.factory",

@@ -16,8 +16,7 @@ const oswald = Oswald({
   variable: "--font-oswald",
 });
 
-const locationLabel = `${siteConfig.address.neighbourhood}, ${siteConfig.address.city}`;
-const defaultTitle = `${siteConfig.name} | Seafood Boil & Grill at ${locationLabel}`;
+const defaultTitle = `${siteConfig.name} | ${siteConfig.tagline}`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -30,14 +29,12 @@ export const metadata: Metadata = {
   keywords: [
     "seafood boil",
     "seafood boil Toronto",
-    "seafood boil North York",
-    "Yonge and Sheppard restaurant",
     "lobster Toronto",
     "crab legs Toronto",
     "king crab",
     "cajun seafood",
     "takeout seafood",
-    "seafood restaurant North York",
+    "seafood restaurant Toronto",
   ],
   alternates: { canonical: "/" },
   openGraph: {
@@ -50,7 +47,7 @@ export const metadata: Metadata = {
         url: "/brand-banner.jpg",
         width: 2048,
         height: 768,
-        alt: `${siteConfig.name} seafood boil at ${locationLabel}`,
+        alt: `${siteConfig.name} seafood boil`,
       },
     ],
     locale: "en_CA",
@@ -100,13 +97,20 @@ const jsonLd = {
   logo: `${siteConfig.url}/logo.jpg`,
   acceptsReservations: false,
   hasMap: siteConfig.directionsUrl,
-  areaServed: [siteConfig.address.neighbourhood, "North York", siteConfig.address.city],
-  openingHoursSpecification: siteConfig.hours.map((h) => ({
-    "@type": "OpeningHoursSpecification",
-    dayOfWeek: h.days,
-    opens: h.opens,
-    closes: h.closes,
-  })),
+  openingHoursSpecification: [
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      opens: "17:00",
+      closes: "23:00",
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Saturday", "Sunday"],
+      opens: "12:00",
+      closes: "00:00",
+    },
+  ],
   address: {
     "@type": "PostalAddress",
     streetAddress: siteConfig.address.line1,
@@ -132,7 +136,7 @@ const jsonLd = {
       },
     ],
   },
-  sameAs: Object.values(siteConfig.social),
+  sameAs: [...Object.values(siteConfig.social), ...Object.values(siteConfig.delivery)].filter(Boolean),
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
