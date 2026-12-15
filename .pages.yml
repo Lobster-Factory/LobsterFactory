@@ -7,6 +7,9 @@ content:
     path: src/content/settings.json
     format: json
     fields:
+      - name: isOpen
+        label: We are open (turns on hours, directions and Call to Order)
+        type: boolean
       - name: name
         label: Restaurant name
         type: string
@@ -47,13 +50,14 @@ content:
           - { name: day, label: "Days (e.g. Monday – Friday)", type: string }
           - { name: time, label: "Hours (e.g. 5 PM – 11 PM)", type: string }
       - name: delivery
-        label: Delivery apps (leave empty to hide the button)
+        label: Delivery apps
         type: object
         fields:
+          - { name: enabled, label: Taking delivery orders (buttons also need "We are open"), type: boolean }
           - { name: ubereats, label: Uber Eats store link, type: string }
           - { name: doordash, label: DoorDash store link, type: string }
       - name: newLocation
-        label: New location pane ("Dine-in coming soon")
+        label: New location pane ("Opening soon")
         type: object
         fields:
           - { name: enabled, label: Show the pane, type: boolean }

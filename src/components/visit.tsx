@@ -1,5 +1,6 @@
 import { Clock, Mail, MapPin, Navigation, Phone } from "lucide-react";
 import { siteConfig } from "@/lib/site";
+import { PrimaryCta } from "@/components/primary-cta";
 import { DeliveryLinks } from "@/components/delivery-links";
 
 export function Visit() {
@@ -8,7 +9,8 @@ export function Visit() {
       <div className="mx-auto grid max-w-6xl gap-8 px-4 sm:px-6 lg:grid-cols-2">
         <div>
           <h2 className="mb-8 text-4xl uppercase text-ink sm:text-5xl">
-            Visit <span className="text-accent">Us</span>
+            {siteConfig.isOpen ? "Visit" : "Opening"}{" "}
+            <span className="text-accent">{siteConfig.isOpen ? "Us" : "Soon"}</span>
           </h2>
 
           <ul className="mb-8 space-y-5">
@@ -19,11 +21,13 @@ export function Visit() {
             <li className="flex items-start gap-4">
               <Clock size={20} className="mt-0.5 shrink-0 text-accent" />
               <span className="space-y-1">
-                {siteConfig.hours.map((h) => (
-                  <span key={h.day} className="block">
-                    <span className="font-semibold">{h.day}:</span> {h.time}
-                  </span>
-                ))}
+                {siteConfig.isOpen
+                  ? siteConfig.hours.map((h) => (
+                      <span key={h.day} className="block">
+                        <span className="font-semibold">{h.day}:</span> {h.time}
+                      </span>
+                    ))
+                  : "Not open yet. Opening date and hours coming soon."}
               </span>
             </li>
             <li className="flex items-center gap-4">
@@ -41,20 +45,17 @@ export function Visit() {
           </ul>
 
           <div className="flex flex-wrap gap-3">
-            <a
-              href={`tel:${siteConfig.phone}`}
-              className="flex items-center gap-2 rounded-full bg-accent px-7 py-3.5 font-semibold text-black transition hover:bg-accent-dark"
-            >
-              <Phone size={17} /> Call to Order
-            </a>
-            <a
-              href={siteConfig.directionsUrl}
-              target="_blank"
-              rel="noreferrer noopener"
-              className="flex items-center gap-2 rounded-full border-2 border-ink px-7 py-3 font-semibold text-ink transition hover:bg-ink hover:text-black"
-            >
-              <Navigation size={17} /> Directions
-            </a>
+            <PrimaryCta className="flex items-center gap-2 rounded-full bg-accent px-7 py-3.5 font-semibold text-black transition hover:bg-accent-dark" />
+            {siteConfig.isOpen && (
+              <a
+                href={siteConfig.directionsUrl}
+                target="_blank"
+                rel="noreferrer noopener"
+                className="flex items-center gap-2 rounded-full border-2 border-ink px-7 py-3 font-semibold text-ink transition hover:bg-ink hover:text-black"
+              >
+                <Navigation size={17} /> Directions
+              </a>
+            )}
           </div>
           <DeliveryLinks className="mt-4" />
         </div>

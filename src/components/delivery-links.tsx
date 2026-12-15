@@ -5,8 +5,10 @@ const services = [
   { key: "doordash", label: "DoorDash", className: "bg-[#FF3008] text-white hover:bg-[#e02a06]" },
 ] as const;
 
-// Shows a button per delivery app whose link is filled in (src/content/settings.json → delivery).
+// Shows a button per delivery app with a link, only while we're open and delivery is switched on
+// (src/content/settings.json → isOpen, delivery.enabled).
 export function DeliveryLinks({ className = "" }: { className?: string }) {
+  if (!siteConfig.isOpen || !siteConfig.delivery.enabled) return null;
   const links = services.filter((s) => siteConfig.delivery[s.key]);
   if (links.length === 0) return null;
 

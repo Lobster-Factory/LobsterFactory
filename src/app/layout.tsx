@@ -47,7 +47,8 @@ export const metadata: Metadata = {
     "takeout seafood",
     "seafood restaurant Toronto",
     "affordable seafood Toronto",
-    "best seafood boil downtown Toronto",
+    "seafood boil North York",
+    "Yonge and Sheppard restaurant",
     "local seafood restaurant",
   ],
   alternates: { canonical: "/" },
@@ -58,8 +59,8 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
     images: [
       {
-        url: "/brand-banner.jpg",
-        width: 2048,
+        url: "/gallery/new/boil-15.jpg",
+        width: 960,
         height: 768,
         alt: `${siteConfig.name} seafood boil`,
       },
@@ -71,7 +72,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: defaultTitle,
     description: siteConfig.description,
-    images: ["/brand-banner.jpg"],
+    images: ["/gallery/new/boil-15.jpg"],
   },
   robots: {
     index: true,
@@ -107,11 +108,12 @@ const jsonLd = {
   telephone: siteConfig.phone,
   email: siteConfig.email,
   url: siteConfig.url,
-  image: [`${siteConfig.url}/brand-banner.jpg`, `${siteConfig.url}/hero-boil.jpg`],
+  image: [`${siteConfig.url}/gallery/new/boil-15.jpg`, `${siteConfig.url}/hero-boil.jpg`],
   logo: `${siteConfig.url}/logo.jpg`,
   acceptsReservations: false,
   hasMap: siteConfig.directionsUrl,
-  openingHoursSpecification: [
+  // Only published while open, so Google never shows hours for a closed restaurant.
+  ...(siteConfig.isOpen ? { openingHoursSpecification: [
     {
       "@type": "OpeningHoursSpecification",
       dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
@@ -124,7 +126,7 @@ const jsonLd = {
       opens: "12:00",
       closes: "00:00",
     },
-  ],
+  ] } : {}),
   address: {
     "@type": "PostalAddress",
     streetAddress: siteConfig.address.line1,
@@ -150,7 +152,7 @@ const jsonLd = {
       },
     ],
   },
-  sameAs: [...Object.values(siteConfig.social), ...Object.values(siteConfig.delivery)].filter(Boolean),
+  sameAs: Object.values(siteConfig.social).filter(Boolean),
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

@@ -8,6 +8,7 @@ export function Footer() {
         <div>
           <p className="font-brand text-2xl text-white">{siteConfig.name}</p>
           <p className="mt-1 text-sm">
+            {siteConfig.isOpen ? "" : "Opening soon: "}
             {siteConfig.fullAddress} ·{" "}
             <a href={`tel:${siteConfig.phone}`} className="hover:text-white">
               {siteConfig.phoneDisplay}

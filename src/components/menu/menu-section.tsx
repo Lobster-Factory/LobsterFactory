@@ -3,6 +3,7 @@ import { BoilBuilder } from "./boil-builder";
 import { OrderProvider } from "./order-context";
 import { OrderSummary } from "./order-summary";
 import { specials, specialsNote } from "@/data/menu";
+import { siteConfig } from "@/lib/site";
 import { withBasePath } from "@/lib/base-path";
 
 const printedMenus = [
@@ -19,7 +20,9 @@ export function MenuSection() {
           Our <span className="text-accent">Menu</span>
         </h2>
         <p className="mt-2 text-muted">
-          Tap to build your order, then call us or copy it to send.
+          {siteConfig.isOpen
+            ? "Tap to build your order, then call us or copy it to send."
+            : "We're not taking orders yet. Have a look around and plan your first boil for opening day."}
         </p>
 
         {specials.length > 0 && (

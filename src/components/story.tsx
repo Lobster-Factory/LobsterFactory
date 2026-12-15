@@ -43,7 +43,7 @@ export function Story() {
               className="h-auto w-full"
             />
             <figcaption className="px-4 py-3 text-sm text-muted">
-              Where it started: our stall at {siteConfig.address.line1}
+              Where it started: our stall at 335 Yonge St (now closed)
             </figcaption>
           </figure>
 
@@ -53,7 +53,7 @@ export function Story() {
               <p className="mt-1 font-heading text-xl font-bold uppercase text-ink">
                 Food court stall
               </p>
-              <p className="text-sm text-muted">{siteConfig.address.line1}</p>
+              <p className="text-sm text-muted">335 Yonge St (now closed)</p>
             </li>
             <li className="rounded-2xl border border-accent bg-card p-5">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">Coming soon</p>

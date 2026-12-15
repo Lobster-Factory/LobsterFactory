@@ -2,8 +2,9 @@
 
 import Image from "next/image";
 import { useState } from "react";
-import { Menu, Phone, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { siteConfig } from "@/lib/site";
+import { PrimaryCta } from "@/components/primary-cta";
 import { withBasePath } from "@/lib/base-path";
 
 const navLinks = [
@@ -42,12 +43,11 @@ export function Header() {
           ))}
         </nav>
 
-        <a
-          href={`tel:${siteConfig.phone}`}
+        <PrimaryCta
+          openLabel="Order Now"
+          closedLabel="Opening Soon"
           className="hidden items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-black transition hover:bg-accent-dark md:flex"
-        >
-          <Phone size={15} /> Order Now
-        </a>
+        />
 
         <button
           type="button"
@@ -72,12 +72,10 @@ export function Header() {
               {link.label}
             </a>
           ))}
-          <a
-            href={`tel:${siteConfig.phone}`}
+          <PrimaryCta
+            openLabel={`Order Now · ${siteConfig.phoneDisplay}`}
             className="mt-4 flex items-center justify-center gap-2 rounded-full bg-accent px-5 py-3 font-semibold text-black"
-          >
-            <Phone size={16} /> Order Now · {siteConfig.phoneDisplay}
-          </a>
+          />
         </nav>
       )}
     </header>

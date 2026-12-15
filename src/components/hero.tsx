@@ -2,10 +2,11 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
-import { ChevronLeft, ChevronRight, Phone } from "lucide-react";
+import { ChevronLeft, ChevronRight, MapPin } from "lucide-react";
 import { siteConfig } from "@/lib/site";
 import { withBasePath } from "@/lib/base-path";
 import { boilProteins } from "@/data/menu";
+import { PrimaryCta } from "@/components/primary-cta";
 import { DeliveryLinks } from "@/components/delivery-links";
 
 const slides = siteConfig.slides;
@@ -71,13 +72,14 @@ export function Hero() {
             Whole lobster, king crab and Dungeness crab, cooked fresh to order in our signature
             sauces. Buckets from ${fromPrice.toFixed(2)}, with two sides included.
           </p>
+          {!siteConfig.isOpen && (
+            <p className="mt-5 flex items-start gap-2 font-semibold text-white">
+              <MapPin size={18} className="mt-0.5 shrink-0 text-accent" aria-hidden />
+              Opening soon at {siteConfig.newLocation.address}
+            </p>
+          )}
           <div className="mt-8 flex flex-wrap gap-3">
-            <a
-              href={`tel:${siteConfig.phone}`}
-              className="flex items-center gap-2 rounded-full bg-accent px-7 py-3.5 font-semibold text-black transition hover:bg-accent-dark"
-            >
-              <Phone size={17} /> Call to Order
-            </a>
+            <PrimaryCta className="flex items-center gap-2 rounded-full bg-accent px-7 py-3.5 font-semibold text-black transition hover:bg-accent-dark" />
             <a
               href="#menu"
               className="rounded-full border-2 border-white px-7 py-3 font-semibold text-white transition hover:bg-white hover:text-black"
