@@ -5,12 +5,10 @@ import Image from "next/image";
 import { ChevronLeft, ChevronRight, MapPin } from "lucide-react";
 import { siteConfig } from "@/lib/site";
 import { withBasePath } from "@/lib/base-path";
-import { boilProteins } from "@/data/menu";
 import { PrimaryCta } from "@/components/primary-cta";
 import { DeliveryLinks } from "@/components/delivery-links";
 
 const slides = siteConfig.slides;
-const fromPrice = Math.min(...boilProteins.map((p) => p.price ?? Infinity));
 const SLIDE_MS = 5000;
 
 export function Hero() {
@@ -69,8 +67,8 @@ export function Hero() {
             <span className="text-accent">Local prices.</span>
           </h1>
           <p className="mt-5 max-w-md text-lg text-white/85">
-            Whole lobster, king crab and Dungeness crab, cooked fresh to order in our signature
-            sauces. Buckets from ${fromPrice.toFixed(2)}, with two sides included.
+            Seafood feasts and boils with lobster, king crab and Dungeness crab, cooked fresh in our
+            signature sauces. Plus lobster favourites and steaks off the grill.
           </p>
           {!siteConfig.isOpen && (
             <p className="mt-5 flex items-start gap-2 font-semibold text-white">

@@ -2,16 +2,16 @@
   "isOpen": false,
   "name": "Lobster Factory",
   "tagline": "Boil & Grill",
-  "description": "Luxury seafood boils at local prices. Lobster Factory is opening a new dine-in restaurant at 4750 Yonge St (Yonge & Sheppard), Toronto. Opening date coming soon.",
+  "description": "Seafood feasts, boils, lobster favourites and steaks off the grill. Lobster Factory Boil & Grill is opening soon at 4750 Yonge St (Yonge & Sheppard), Toronto.",
   "phone": "+14162059746",
   "phoneDisplay": "(416) 205-9746",
-  "smsBody": "Hi! I'd like to place a takeout order at Lobster Factory:",
+  "smsBody": "Hi! I have a question for Lobster Factory:",
   "email": "lobsterfactory5@gmail.com",
   "address": {
     "line1": "4750 Yonge St",
     "city": "Toronto",
     "state": "ON",
-    "zip": "",
+    "zip": "M2N 5M4",
     "country": "CA"
   },
   "hours": [
@@ -26,22 +26,22 @@
   ],
   "delivery": {
     "enabled": false,
-    "ubereats": "https://www.ubereats.com/ca/store/lobster-factory-boil-and-gril-335-yonge-street/S8CZmx6iXlaqErBh7LbC_Q",
-    "doordash": "https://www.doordash.com/store/lobster-factory-boil-&-grill-toronto-52544187/122816746/"
+    "ubereats": "",
+    "doordash": ""
   },
   "newLocation": {
     "enabled": true,
     "heading": "Opening Soon",
-    "text": "Our stall at 335 Yonge St is now closed while we get our new dine-in restaurant ready. Takeout and delivery are paused until we open.",
+    "text": "Our new dine-in restaurant is almost ready, with seafood feasts, boils, lobster favourites and steaks off the grill. Follow us on Instagram for the opening date.",
     "address": "4750 Yonge St, Toronto (Yonge & Sheppard)"
   },
   "story": {
     "enabled": true,
     "heading": "From a food court stall to our own table",
     "paragraphs": [
-      "Lobster Factory started as a little food court stall at 335 Yonge St, cooking seafood boils fresh to order, one bucket at a time.",
+      "Lobster Factory started small, cooking seafood boils fresh to order, one bucket at a time.",
       "Every order, every kind review, and every time you told a friend about us helped us get here. To everyone who's supported us along the way: thank you for growing with us.",
-      "We've now closed the stall and we're leveling up with our own dine-in spot at Yonge & Sheppard. We can't wait to see some familiar faces around the table, meet a few new ones, and serve you a boil at your table."
+      "Now we're leveling up with our own dine-in restaurant at Yonge & Sheppard, with a full menu of seafood feasts, lobster favourites and steaks off the grill. We can't wait to see some familiar faces around the table, meet a few new ones, and serve you a boil at your table."
     ],
     "signoff": "Coming soon. Follow us for the opening date!"
   },
@@ -108,10 +108,6 @@
     {
       "image": "/gallery/new/boil-14.jpg",
       "caption": "Clams Boil"
-    },
-    {
-      "image": "/gallery/new/boil-20.jpg",
-      "caption": "Chicken Slices Boil"
     },
     {
       "image": "/gallery/new/boil-18.jpg",

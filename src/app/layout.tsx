@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Inter, Oswald, Playfair_Display, Rye } from "next/font/google";
 import "./globals.css";
 import { siteConfig } from "@/lib/site";
-import { boilProteins, menuExtras } from "@/data/menu";
+import { menuSections } from "@/data/menu";
 import { Analytics } from "@/components/analytics";
 
 const rye = Rye({
@@ -44,7 +44,8 @@ export const metadata: Metadata = {
     "crab legs Toronto",
     "king crab",
     "cajun seafood",
-    "takeout seafood",
+    "lobster roll Toronto",
+    "steak Yonge and Sheppard",
     "seafood restaurant Toronto",
     "affordable seafood Toronto",
     "seafood boil North York",
@@ -88,14 +89,27 @@ export const metadata: Metadata = {
     : {}),
 };
 
-const toMenuItem = (item: { label: string; price?: number; detail?: string }) => ({
+const toMenuItem = (item: { name: string; price?: string; detail?: string }) => ({
   "@type": "MenuItem",
-  name: item.label,
+  name: item.name,
   ...(item.detail ? { description: item.detail } : {}),
-  ...(item.price
-    ? { offers: { "@type": "Offer", price: item.price.toFixed(2), priceCurrency: "CAD" } }
+  // Only single fixed prices; market-price and multi-size items are listed without one.
+  ...(item.price && /^\d+(\.\d+)?$/.test(item.price)
+    ? { offers: { "@type": "Offer", price: item.price, priceCurrency: "CAD" } }
     : {}),
 });
+
+// Option lists (sauces, heat, temperatures) aren't dishes, so only the dishes are listed.
+const menuJsonSections = menuSections
+  .filter((s) => s.id !== "boils")
+  .map((s) => ({
+    "@type": "MenuSection",
+    name: [s.title, s.accent].filter(Boolean).join(" ").replace(":", ""),
+    ...(s.intro ? { description: s.intro } : {}),
+    hasMenuItem: (s.id === "steaks" ? s.blocks.slice(0, 1) : s.blocks)
+      .flatMap((b) => (s.id === "feasts" ? [{ name: b.heading ?? "", price: "Market price" }] : b.items))
+      .map(toMenuItem),
+  }));
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -138,19 +152,7 @@ const jsonLd = {
   hasMenu: {
     "@type": "Menu",
     url: `${siteConfig.url}/#menu`,
-    hasMenuSection: [
-      {
-        "@type": "MenuSection",
-        name: "Seafood Boils",
-        description: "Every bucket comes with two sides. Choose your sauce and spice level.",
-        hasMenuItem: boilProteins.map(toMenuItem),
-      },
-      {
-        "@type": "MenuSection",
-        name: "Sides & Shareables",
-        hasMenuItem: menuExtras.map(toMenuItem),
-      },
-    ],
+    hasMenuSection: menuJsonSections,
   },
   sameAs: Object.values(siteConfig.social).filter(Boolean),
 };

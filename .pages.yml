@@ -28,7 +28,7 @@ content:
         label: Phone as shown on the site
         type: string
       - name: smsBody
-        label: Pre-filled text message for orders
+        label: Pre-filled text message (if texting is used)
         type: string
       - name: email
         label: Email
@@ -114,65 +114,31 @@ content:
     path: src/content/menu.json
     format: json
     fields:
-      - name: boilProteins
-        label: Boil buckets
+      - { name: intro, label: Line under "Our Menu", type: string }
+      - name: sections
+        label: Menu sections (shown in this order)
         type: object
         list: true
         fields:
-          - { name: label, label: Item, type: string, required: true }
-          - { name: price, label: Price ($), type: number }
-          - { name: image, label: "Photo path (e.g. /gallery/new/boil-06.jpg)", type: string }
-      - { name: sidesToChoose, label: Number of sides included, type: number }
-      - name: sides
-        label: Sides to choose from
-        type: object
+          - { name: id, label: "Short id, no spaces (used for the jump links)", type: string, required: true }
+          - { name: title, label: "Title, first word(s) (e.g. Seafood)", type: string }
+          - { name: accent, label: "Title, highlighted word (e.g. Feasts)", type: string, required: true }
+          - { name: intro, label: Note under the title, type: string }
+          - name: blocks
+            label: Groups (each group shows as a column)
+            type: object
+            list: true
+            fields:
+              - { name: heading, label: "Group heading (e.g. Feast for 1); leave empty for none", type: string }
+              - name: items
+                label: Items
+                type: object
+                list: true
+                fields:
+                  - { name: name, label: Item, type: string, required: true }
+                  - { name: price, label: "Price (e.g. 17.99, 10.99 / 18.99 or Market price)", type: string }
+                  - { name: detail, label: Description, type: string }
+      - name: footnotes
+        label: Small print under the menu
+        type: text
         list: true
-        fields:
-          - { name: label, label: Side, type: string, required: true }
-      - name: sauces
-        label: Sauces
-        type: object
-        list: true
-        fields:
-          - { name: label, label: Sauce, type: string, required: true }
-      - name: spiceLevels
-        label: Spice levels
-        type: object
-        list: true
-        fields:
-          - { name: label, label: Level, type: string, required: true }
-      - { name: premiumAddOnPrice, label: Premium add-on price ($), type: number }
-      - name: premiumAddOns
-        label: Premium add-ons
-        type: object
-        list: true
-        fields:
-          - { name: label, label: Add-on, type: string, required: true }
-      - { name: specialsNote, label: Specials note, type: string }
-      - name: specials
-        label: Specials
-        type: object
-        list: true
-        fields:
-          - { name: label, label: Item, type: string, required: true }
-          - { name: price, label: Price ($), type: number }
-          - { name: image, label: Photo path, type: string }
-      - name: menuExtras
-        label: Sides & shareables
-        type: object
-        list: true
-        fields:
-          - { name: label, label: Item, type: string, required: true }
-          - { name: price, label: Price ($), type: number }
-          - { name: detail, label: Note, type: string }
-      - name: friedRiceChoices
-        label: Fried rice choices
-        type: string
-        list: true
-      - { name: comboPrice, label: Combo drink price ($), type: number }
-      - name: comboDrinks
-        label: Combo drinks
-        type: object
-        list: true
-        fields:
-          - { name: label, label: Drink, type: string, required: true }

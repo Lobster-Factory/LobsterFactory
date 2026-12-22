@@ -1,7 +1,4 @@
 import { ChefHat, Crown, MapPin, Tag } from "lucide-react";
-import { boilProteins } from "@/data/menu";
-
-const fromPrice = Math.min(...boilProteins.map((p) => p.price ?? Infinity));
 
 const points = [
   {
@@ -12,12 +9,12 @@ const points = [
   {
     icon: Tag,
     title: "Honest prices",
-    text: `Buckets from $${fromPrice.toFixed(2)} with two sides included. A feast that doesn't need an occasion.`,
+    text: "Fair prices on generous feasts, with sides included in every boil. A feast that doesn't need an occasion.",
   },
   {
     icon: MapPin,
     title: "Proudly local",
-    text: "Toronto-owned and grown from a little food court stall on Yonge, one bucket at a time.",
+    text: "Toronto-owned and run, and proud to be cooking for our neighbours at Yonge & Sheppard.",
   },
   {
     icon: ChefHat,

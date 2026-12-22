@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { MapPin } from "lucide-react";
 import { InstagramIcon } from "@/components/icons";
 import { siteConfig } from "@/lib/site";
 import { withBasePath } from "@/lib/base-path";
@@ -32,38 +33,21 @@ export function Story() {
           )}
         </div>
 
-        <div>
-          <figure className="overflow-hidden rounded-2xl border border-line bg-card shadow-lg">
+        <figure className="overflow-hidden rounded-2xl border border-line bg-card shadow-lg">
+          <span className="relative block aspect-[5/4]">
             <Image
-              src={withBasePath("/brand-banner.jpg")}
-              alt="Lobster Factory banner from our original stall at 335 Yonge Street"
-              width={2048}
-              height={768}
+              src={withBasePath("/gallery/new/boil-15.jpg")}
+              alt="Lobster, king crab and snow crab seafood boil spread"
+              fill
               sizes="(min-width: 1024px) 50vw, 100vw"
-              className="h-auto w-full"
+              className="object-cover"
             />
-            <figcaption className="px-4 py-3 text-sm text-muted">
-              Where it started: our stall at 335 Yonge St (now closed)
-            </figcaption>
-          </figure>
-
-          <ol className="mt-6 grid grid-cols-2 gap-4">
-            <li className="rounded-2xl border border-line bg-card p-5">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-muted">Where it started</p>
-              <p className="mt-1 font-heading text-xl font-bold uppercase text-ink">
-                Food court stall
-              </p>
-              <p className="text-sm text-muted">335 Yonge St (now closed)</p>
-            </li>
-            <li className="rounded-2xl border border-accent bg-card p-5">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">Coming soon</p>
-              <p className="mt-1 font-heading text-xl font-bold uppercase text-ink">
-                Our own dine-in
-              </p>
-              <p className="text-sm text-muted">{newLocation.address}</p>
-            </li>
-          </ol>
-        </div>
+          </span>
+          <figcaption className="flex items-center gap-2 px-5 py-4 font-semibold text-ink">
+            <MapPin size={18} className="shrink-0 text-accent" aria-hidden />
+            {siteConfig.isOpen ? "Now open" : "Opening soon"} at {newLocation.address}
+          </figcaption>
+        </figure>
       </div>
     </section>
   );

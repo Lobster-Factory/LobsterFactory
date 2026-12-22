@@ -1,23 +1,19 @@
 // Menu content lives in src/content/menu.json so it can be edited from Pages CMS (see .pages.yml).
 import menu from "@/content/menu.json";
 
-export type MenuOption = {
-  label: string;
-  price?: number;
-  detail?: string;
-  image?: string;
+export type MenuItem = { name: string; price?: string; detail?: string };
+export type MenuBlock = { heading?: string; items: MenuItem[] };
+export type MenuCategory = {
+  id: string;
+  title?: string;
+  accent: string;
+  intro?: string;
+  blocks: MenuBlock[];
 };
 
-export const boilProteins: MenuOption[] = menu.boilProteins;
-export const sidesToChoose: number = menu.sidesToChoose;
-export const sides: MenuOption[] = menu.sides;
-export const sauces: MenuOption[] = menu.sauces;
-export const spiceLevels: MenuOption[] = menu.spiceLevels;
-export const premiumAddOnPrice: number = menu.premiumAddOnPrice;
-export const premiumAddOns: MenuOption[] = menu.premiumAddOns;
-export const specialsNote: string = menu.specialsNote;
-export const specials: MenuOption[] = menu.specials;
-export const menuExtras: MenuOption[] = menu.menuExtras;
-export const friedRiceChoices: string[] = menu.friedRiceChoices;
-export const comboPrice: number = menu.comboPrice;
-export const comboDrinks: MenuOption[] = menu.comboDrinks;
+export const menuIntro: string = menu.intro;
+export const menuSections: MenuCategory[] = menu.sections;
+export const menuFootnotes: string[] = menu.footnotes;
+
+// "10.99 / 18.99" -> "$10.99 / $18.99"; text like "Market price" is left alone.
+export const formatPrice = (price: string) => price.replace(/(\d+(?:\.\d{1,2})?)/g, "$$$1");

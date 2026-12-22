@@ -1,62 +1,217 @@
 {
-  "boilProteins": [
-    { "label": "Shrimp", "price": 18.99, "image": "/gallery/new/boil-06.jpg" },
-    { "label": "Headless Shrimp", "price": 22.99, "image": "/gallery/headless-shrimp.jpg" },
-    { "label": "Mussels", "price": 18.99, "image": "/gallery/new/boil-04.jpg" },
-    { "label": "Clams", "price": 18.99, "image": "/gallery/new/boil-02.jpg" },
-    { "label": "Chicken Slices", "price": 16.99, "image": "/gallery/new/boil-17.jpg" },
-    { "label": "Snow Crab Legs", "price": 39.99, "image": "/gallery/new/boil-05.jpg" },
-    { "label": "Dungeness Crab", "price": 49.99, "image": "/gallery/new/boil-13.jpg" },
-    { "label": "Lobster", "price": 55.99, "image": "/gallery/new/boil-01.jpg" },
-    { "label": "King Crab Legs", "price": 85.99, "image": "/gallery/new/boil-10.jpg" }
+  "intro": "Our dine-in menu for Yonge & Sheppard. Seafood feasts and boils are market price.",
+  "sections": [
+    {
+      "id": "feasts",
+      "title": "Seafood",
+      "accent": "Feasts",
+      "intro": "Market price on all selections.",
+      "blocks": [
+        {
+          "heading": "Feast for 1",
+          "items": [
+            { "name": "Choice of 2", "detail": "Shrimp ½ lb · Headless Shrimp ½ lb (+$3/order) · Mussels ½ lb · Clams ½ lb" },
+            { "name": "Choice of 1", "detail": "Factory Fried Rice (seafood, chicken or sausage) · Factory Seafood Pasta" },
+            { "name": "Comes with", "detail": "Cajun Fries" }
+          ]
+        },
+        {
+          "heading": "Feast for 2",
+          "items": [
+            { "name": "Choice of 1", "detail": "Snow Crab ½ lb · Lobster Tail" },
+            { "name": "Choice of 2", "detail": "Shrimp ½ lb · Headless Shrimp ½ lb (+$3/order) · Mussels ½ lb · Clams ½ lb" },
+            { "name": "Choice of 1", "detail": "Factory Fried Rice (seafood, chicken or sausage) · Factory Seafood Pasta" },
+            { "name": "Comes with", "detail": "Cajun Fries and 2 regular sides (corn, steamed rice, potato, boiled egg)" }
+          ]
+        },
+        {
+          "heading": "Family Feast",
+          "items": [
+            { "name": "Lobster & Dungeness Crab" },
+            { "name": "Choice of 2", "detail": "Shrimp ½ lb · Headless Shrimp ½ lb (+$3/order) · Mussels ½ lb · Clams ½ lb" },
+            { "name": "Choice of 1", "detail": "Factory Fried Rice (seafood, chicken or sausage) · Factory Seafood Pasta" },
+            { "name": "Comes with", "detail": "Cajun Fries and 4 regular sides (corn, steamed rice, potato, boiled egg)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boils",
+      "title": "",
+      "accent": "Boils",
+      "intro": "Includes 2 sides: corn, potato, boiled egg and rice. Market price on all selections.",
+      "blocks": [
+        {
+          "heading": "Step 1 · Choose your boil",
+          "items": [
+            { "name": "Factory Boil: You Can Choose", "detail": "Lobster · King Crab · Dungeness Crab · Snow Crab · Crawfish · Shrimp · Headless Shrimp · Mussels · Clams" },
+            { "name": "Build Your Boil: Mix & Match", "detail": "Choose any 2 favourites, ½ lb per selection: Snow Crab · Crawfish · Shrimp · Headless Shrimp · Mussels · Clams" }
+          ]
+        },
+        {
+          "heading": "Step 2 · Choose your flavour",
+          "items": [
+            { "name": "OG Sauce", "detail": "Cajun, lemon pepper, garlic and our secret seasoning, for the richest flavour." },
+            { "name": "Cajun", "detail": "A bold blend of paprika. A medley of savoury and spice." },
+            { "name": "Lemon Pepper", "detail": "A zesty blend of lemon seasoning and fresh cracked black pepper." },
+            { "name": "Garlic", "detail": "Roasted garlic butter infused with secret seasoning." }
+          ]
+        },
+        {
+          "heading": "Step 3 · Choose your heat",
+          "items": [
+            { "name": "Mild" },
+            { "name": "Medium" },
+            { "name": "Hot" },
+            { "name": "Extra Hot" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "add-ons",
+      "title": "",
+      "accent": "Add-Ons",
+      "intro": "",
+      "blocks": [
+        {
+          "heading": "Regular sides",
+          "items": [
+            { "name": "Corn", "price": "2.99" },
+            { "name": "Potato", "price": "2.99" },
+            { "name": "Steamed Rice", "price": "3.99" },
+            { "name": "Boiled Egg", "price": "1.99" }
+          ]
+        },
+        {
+          "heading": "Premium sides",
+          "items": [
+            { "name": "Sausages", "price": "5.99" },
+            { "name": "Broccoli", "price": "5.99" },
+            { "name": "Noodles", "price": "5.99" },
+            { "name": "Okra", "price": "5.99" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lobster",
+      "title": "Lobster",
+      "accent": "Lineup",
+      "intro": "",
+      "blocks": [
+        {
+          "heading": "",
+          "items": [
+            { "name": "Lobster Roll", "price": "22.99" },
+            { "name": "Lobster Bisque", "price": "13.99" },
+            { "name": "Lobster Poutine", "price": "17.99" },
+            { "name": "Lobster Mac & Cheese", "price": "18.99" },
+            { "name": "Lobster Ball", "price": "10.99" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "factory-items",
+      "title": "Factory",
+      "accent": "Items",
+      "intro": "",
+      "blocks": [
+        {
+          "heading": "",
+          "items": [
+            { "name": "Factory Fried Rice", "price": "17.99", "detail": "Seafood, chicken or sausage" },
+            { "name": "Factory Seafood Pasta", "price": "17.99" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bites",
+      "title": "Bites &",
+      "accent": "Sides",
+      "intro": "",
+      "blocks": [
+        {
+          "heading": "",
+          "items": [
+            { "name": "Fries", "price": "5.99" },
+            { "name": "Cajun Fries", "price": "7.99" },
+            { "name": "Sweet Potato Fries", "price": "6.99" },
+            { "name": "Calamari", "price": "16.99" },
+            { "name": "Chicken Wings", "price": "10.99 / 18.99", "detail": "6 pc / 12 pc" },
+            { "name": "Chicken Tenders", "price": "15.99" },
+            { "name": "Fish & Chips", "price": "15.99" },
+            { "name": "Tempura Shrimp + Fries", "price": "15.99" },
+            { "name": "Garlic Bread", "price": "5.99" },
+            { "name": "Fresh Oysters*", "price": "Market price" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seafood-grill",
+      "title": "Seafood",
+      "accent": "Grill",
+      "intro": "",
+      "blocks": [
+        {
+          "heading": "",
+          "items": [
+            { "name": "Cajun Grilled Lobster", "price": "58.99", "detail": "Includes 2 sides: corn, potato, boiled egg or rice" },
+            { "name": "Cajun Grilled Shrimp", "price": "23.99" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "steaks",
+      "title": "Grill:",
+      "accent": "Steaks",
+      "intro": "",
+      "blocks": [
+        {
+          "heading": "Step 1 · Choose your steak",
+          "items": [
+            { "name": "Medallion", "price": "36.99" },
+            { "name": "Striploin", "price": "38.99" },
+            { "name": "Top Sirloin", "price": "38.99" },
+            { "name": "Ribeye", "price": "40.99" }
+          ]
+        },
+        {
+          "heading": "Step 2 · Choose your temperature",
+          "items": [
+            { "name": "Medium Rare" },
+            { "name": "Medium" },
+            { "name": "Medium Well" },
+            { "name": "Well Done" }
+          ]
+        },
+        {
+          "heading": "Step 3 · Choose any 2 sides",
+          "items": [
+            { "name": "Rice" },
+            { "name": "Mashed Potato" },
+            { "name": "Fries" },
+            { "name": "Broccoli" }
+          ]
+        },
+        {
+          "heading": "Step 4 · Choose your sauce",
+          "items": [
+            { "name": "OG Sauce", "detail": "Cajun, lemon pepper, garlic and our secret seasoning." },
+            { "name": "Cajun", "detail": "A bold blend of paprika. A medley of savoury and spice." },
+            { "name": "Garlic Butter", "detail": "Roasted garlic butter infused with secret seasoning." }
+          ]
+        }
+      ]
+    }
   ],
-  "sidesToChoose": 2,
-  "sides": [
-    { "label": "Corn" },
-    { "label": "Potatoes" },
-    { "label": "Boiled Egg" },
-    { "label": "Steamed Rice" }
-  ],
-  "sauces": [
-    { "label": "The OG Sauce" },
-    { "label": "Cajun" },
-    { "label": "Garlic Butter" },
-    { "label": "Lemon Pepper" }
-  ],
-  "spiceLevels": [
-    { "label": "Mild" },
-    { "label": "Medium" },
-    { "label": "Hot" },
-    { "label": "Extra Hot" }
-  ],
-  "premiumAddOnPrice": 5.99,
-  "premiumAddOns": [
-    { "label": "Okra" },
-    { "label": "Noodles" },
-    { "label": "Broccoli" },
-    { "label": "Sausage (Chicken)" }
-  ],
-  "specialsNote": "Comes with 2 sides",
-  "specials": [
-    { "label": "Lobster", "price": 55.99, "image": "/gallery/new/boil-09.jpg" },
-    { "label": "King Crab Legs", "price": 85.99, "image": "/gallery/new/boil-10.jpg" },
-    { "label": "Dungeness Crab", "price": 55.99, "image": "/gallery/new/boil-21.jpg" }
-  ],
-  "menuExtras": [
-    { "label": "Calamari", "price": 15.99 },
-    { "label": "Lobster Sandwich", "price": 17.99 },
-    { "label": "Shrimp Tempura", "price": 15.99 },
-    { "label": "Garlic Bread", "price": 6.99, "detail": "3 pieces" },
-    { "label": "Fried Rice", "price": 18.99, "detail": "Seafood, chicken, or sausage" }
-  ],
-  "friedRiceChoices": ["Seafood", "Chicken", "Sausage"],
-  "comboPrice": 1.5,
-  "comboDrinks": [
-    { "label": "Coca Cola" },
-    { "label": "Diet Coke" },
-    { "label": "Ginger Ale" },
-    { "label": "Fanta" },
-    { "label": "Sprite" },
-    { "label": "Water Bottle" }
+  "footnotes": [
+    "Our menu contains soy, seafood (fish and shellfish), gluten and mustard. Other allergens may be present due to shared facilities or on-site preparation. While we take precautions to prevent cross-contamination, we cannot guarantee allergen-free meals. Please tell your server about any allergies or dietary restrictions.",
+    "*Warning: consuming raw oysters may cause serious illness or death, particularly for people with liver disease, cancer or weakened immune systems. If you become ill after eating raw oysters, seek immediate medical attention. Consult your physician if you are at risk.",
+    "A 15% service charge applies to parties of 6 or more."
   ]
 }
