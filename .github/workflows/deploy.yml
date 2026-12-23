@@ -34,7 +34,7 @@ jobs:
         env:
           NEXT_PUBLIC_SITE_URL: https://lobsterfactory.ca
           # Set these under GitHub repo → Settings → Secrets and variables → Actions → Variables.
-          NEXT_PUBLIC_GA_ID: ${{ vars.NEXT_PUBLIC_GA_ID }}
+          NEXT_PUBLIC_GA_ID: ${{ vars.NEXT_PUBLIC_GA_ID || 'G-BP7D1JN0K5' }}
           NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION: ${{ vars.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }}
         run: npm run build
 
