@@ -75,6 +75,25 @@ content:
           - { name: openHeading, label: Heading once open, type: string }
           - { name: openText, label: Message once open, type: text }
           - { name: address, label: New address, type: string }
+      - name: special
+        label: Limited-time special
+        type: object
+        fields:
+          - { name: enabled, label: Show the special, type: boolean }
+          - { name: endsAt, label: "Hides itself after (e.g. 2027-01-11T00:00:00-05:00)", type: string }
+          - { name: eyebrow, label: Small line above the heading, type: string }
+          - { name: heading, label: Heading, type: string }
+          - { name: dates, label: Dates as shown, type: string }
+          - { name: text, label: What is included, type: text }
+          - name: prices
+            label: Prices
+            type: object
+            list: true
+            fields:
+              - { name: label, label: "Who it is for (e.g. per person)", type: string }
+              - { name: price, label: "Price, numbers only (e.g. 59.99)", type: string }
+          - { name: note, label: Small print, type: string }
+          - { name: image, label: Flyer image path, type: string }
       - name: story
         label: Our Story section
         type: object

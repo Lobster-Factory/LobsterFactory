@@ -5,7 +5,7 @@ import Image from "next/image";
 import { ChevronLeft, ChevronRight, MapPin } from "lucide-react";
 import { siteConfig } from "@/lib/site";
 import { withBasePath } from "@/lib/base-path";
-import { ByOpening } from "@/components/by-opening";
+import { ByDate, ByOpening } from "@/components/by-opening";
 import { PrimaryCta } from "@/components/primary-cta";
 import { DeliveryLinks } from "@/components/delivery-links";
 
@@ -79,6 +79,21 @@ export function Hero() {
                 {siteConfig.newLocation.address}
               </span>
             </p>
+          )}
+          {siteConfig.special.enabled && (
+            <ByDate
+              at={siteConfig.special.endsAt}
+              after={null}
+              before={
+                <a
+                  href="#special"
+                  className="mt-4 inline-block font-semibold text-accent underline underline-offset-4 hover:text-white"
+                >
+                  {siteConfig.special.heading} special: ${siteConfig.special.prices[0]?.price}{" "}
+                  {siteConfig.special.prices[0]?.label}
+                </a>
+              }
+            />
           )}
           <div className="mt-8 flex flex-wrap gap-3">
             <PrimaryCta className="flex items-center gap-2 rounded-full bg-accent px-7 py-3.5 font-semibold text-black transition hover:bg-accent-dark" />

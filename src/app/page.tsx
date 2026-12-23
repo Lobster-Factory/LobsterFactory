@@ -1,6 +1,7 @@
 import { Header } from "@/components/header";
 import { Hero } from "@/components/hero";
 import { NewLocation } from "@/components/new-location";
+import { SpecialOffer } from "@/components/special-offer";
 import { WhyUs } from "@/components/why-us";
 import { MenuSection } from "@/components/menu/menu-section";
 import { SocialProof } from "@/components/social-proof";
@@ -15,6 +16,7 @@ export default function Home() {
       <main className="flex-1">
         <Hero />
         <NewLocation />
+        <SpecialOffer />
         <WhyUs />
         <MenuSection />
         <SocialProof />

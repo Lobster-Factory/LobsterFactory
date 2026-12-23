@@ -125,7 +125,7 @@ const jsonLd = {
   url: siteConfig.url,
   image: [`${siteConfig.url}/gallery/new/boil-15.jpg`, `${siteConfig.url}/hero-boil.jpg`],
   logo: `${siteConfig.url}/logo.jpg`,
-  acceptsReservations: false,
+  acceptsReservations: true,
   hasMap: siteConfig.directionsUrl,
   // Only published while open, so Google never shows hours for a closed restaurant.
   ...(siteConfig.isOpen ? { openingHoursSpecification: toOpeningHours(siteConfig.hours) } : {}),

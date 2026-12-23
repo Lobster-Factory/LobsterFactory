@@ -34,11 +34,31 @@
   },
   "newLocation": {
     "enabled": true,
-    "heading": "Grand Opening: Thursday, December 24",
+    "heading": "Christmas Eve Grand Opening: Thursday, December 24",
     "text": "Doors open at 12 PM. Join us for seafood feasts, boils, lobster favourites and steaks off the grill. We're open on all holidays.",
     "openHeading": "Now Open",
     "openText": "Come dine with us for seafood feasts, boils, lobster favourites and steaks off the grill. We're open on all holidays.",
     "address": "4750 Yonge St, Toronto (Yonge & Sheppard)"
+  },
+  "special": {
+    "enabled": true,
+    "endsAt": "2027-01-11T00:00:00-05:00",
+    "eyebrow": "Grand opening special",
+    "heading": "All-You-Can-Eat Seafood",
+    "dates": "December 24, 2026 – January 10, 2027",
+    "text": "Each guest gets a half pound of snow crab and one lobster tail, plus unlimited shrimp, mussels and clams.",
+    "prices": [
+      {
+        "label": "per person",
+        "price": "59.99"
+      },
+      {
+        "label": "kids 12 and under",
+        "price": "37.88"
+      }
+    ],
+    "note": "Reservations required for this special. Terms and conditions apply.",
+    "image": "/specials/grand-opening.jpg"
   },
   "story": {
     "enabled": true,
@@ -120,6 +140,9 @@
     }
   ],
   "instagramPosts": [
+    {
+      "url": "https://www.instagram.com/p/DhNyBsvxaKO/"
+    },
     {
       "url": "https://www.instagram.com/p/De0iAeROI_w/"
     },
