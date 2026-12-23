@@ -28,9 +28,7 @@
   ],
   "hoursNote": "Open on all holidays",
   "delivery": {
-    "enabled": false,
-    "ubereats": "",
-    "doordash": ""
+    "enabled": false
   },
   "newLocation": {
     "enabled": true,
@@ -69,33 +67,6 @@
       "Now we're leveling up with our own dine-in restaurant at Yonge & Sheppard, with a full menu of seafood feasts, lobster favourites and steaks off the grill. We can't wait to see some familiar faces around the table, meet a few new ones, and serve you a boil at your table."
     ],
     "signoff": "Follow us on Instagram"
-  },
-  "social": {
-    "instagram": "https://www.instagram.com/lobsterfactory335/",
-    "tiktok": "https://tiktok.com/@lobster.factory",
-    "yelp": "https://yelp.com/biz/lobsterfactory"
-  },
-  "reviews": {
-    "rating": 4.6,
-    "count": 21,
-    "url": "https://maps.google.com/?cid=5809739554096868059",
-    "items": [
-      {
-        "name": "Wing C.",
-        "stars": 5,
-        "text": "For this price, location, and quality, there's really nothing to complain about. The OG Sauce is incredibly flavorful."
-      },
-      {
-        "name": "Bablu Y.",
-        "stars": 5,
-        "text": "Everything was fresh, flavorful, and perfectly cooked. The portions were generous and the service was warm and welcoming."
-      },
-      {
-        "name": "Jody M.",
-        "stars": 5,
-        "text": "Love the taste of everything we ordered: king crab, lobster, headless shrimp."
-      }
-    ]
   },
   "slides": [
     {
@@ -139,6 +110,28 @@
       "caption": "Shrimp Fried Rice"
     }
   ],
+  "reviews": {
+    "rating": 4.7,
+    "count": 26,
+    "url": "https://maps.google.com/?cid=5809739554096868059",
+    "items": [
+      {
+        "name": "Wing C.",
+        "stars": 5,
+        "text": "For this price, location, and quality, there's really nothing to complain about. The OG Sauce is incredibly flavorful."
+      },
+      {
+        "name": "Bablu Y.",
+        "stars": 5,
+        "text": "Everything was fresh, flavorful, and perfectly cooked. The portions were generous and the service was warm and welcoming."
+      },
+      {
+        "name": "Jody M.",
+        "stars": 5,
+        "text": "Love the taste of everything we ordered: king crab, lobster, headless shrimp."
+      }
+    ]
+  },
   "instagramPosts": [
     {
       "url": "https://www.instagram.com/p/DhNyBsvxaKO/"
@@ -152,5 +145,10 @@
     {
       "url": "https://www.instagram.com/p/DgGPVzWvkrs/"
     }
-  ]
+  ],
+  "social": {
+    "instagram": "https://www.instagram.com/lobsterfactory335/",
+    "tiktok": "https://tiktok.com/@lobster.factory",
+    "yelp": "https://yelp.com/biz/lobsterfactory"
+  }
 }
