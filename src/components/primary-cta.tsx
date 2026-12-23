@@ -2,10 +2,10 @@ import { Phone } from "lucide-react";
 import { InstagramIcon } from "@/components/icons";
 import { siteConfig } from "@/lib/site";
 
-// Main button. While settings.isOpen is false nobody can order, so it points to Instagram instead.
+// Main button. While settings.isOpen is false nobody can visit, so it points to Instagram instead.
 export function PrimaryCta({
   className,
-  openLabel = "Call to Order",
+  openLabel = "Call Us",
   closedLabel = "Follow for Opening Date",
 }: {
   className: string;

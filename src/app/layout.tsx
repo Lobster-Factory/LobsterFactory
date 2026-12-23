@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Oswald, Playfair_Display, Rye } from "next/font/google";
 import "./globals.css";
+import { toOpeningHours } from "@/lib/hours";
 import { siteConfig } from "@/lib/site";
 import { menuSections } from "@/data/menu";
 import { Analytics } from "@/components/analytics";
@@ -127,20 +128,7 @@ const jsonLd = {
   acceptsReservations: false,
   hasMap: siteConfig.directionsUrl,
   // Only published while open, so Google never shows hours for a closed restaurant.
-  ...(siteConfig.isOpen ? { openingHoursSpecification: [
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      opens: "17:00",
-      closes: "23:00",
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Saturday", "Sunday"],
-      opens: "12:00",
-      closes: "00:00",
-    },
-  ] } : {}),
+  ...(siteConfig.isOpen ? { openingHoursSpecification: toOpeningHours(siteConfig.hours) } : {}),
   address: {
     "@type": "PostalAddress",
     streetAddress: siteConfig.address.line1,

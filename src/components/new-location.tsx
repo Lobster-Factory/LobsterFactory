@@ -1,4 +1,5 @@
 import { MapPin } from "lucide-react";
+import { ByOpening } from "@/components/by-opening";
 import { siteConfig } from "@/lib/site";
 
 export function NewLocation() {
@@ -13,9 +14,11 @@ export function NewLocation() {
             New Location
           </p>
           <h2 id="new-location-heading" className="text-2xl uppercase sm:text-3xl">
-            {newLocation.heading}
+            <ByOpening before={newLocation.heading} after={newLocation.openHeading} />
           </h2>
-          <p className="mt-1 text-white/90">{newLocation.text}</p>
+          <p className="mt-1 text-white/90">
+            <ByOpening before={newLocation.text} after={newLocation.openText} />
+          </p>
         </div>
         {newLocation.address && (
           <p className="flex shrink-0 items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-semibold text-hot">

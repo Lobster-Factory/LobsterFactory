@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { MapPin } from "lucide-react";
+import { ByOpening } from "@/components/by-opening";
 import { InstagramIcon } from "@/components/icons";
 import { siteConfig } from "@/lib/site";
 import { withBasePath } from "@/lib/base-path";
@@ -45,7 +46,12 @@ export function Story() {
           </span>
           <figcaption className="flex items-center gap-2 px-5 py-4 font-semibold text-ink">
             <MapPin size={18} className="shrink-0 text-accent" aria-hidden />
-            {siteConfig.isOpen ? "Now open" : "Opening soon"} at {newLocation.address}
+            <span>
+              {siteConfig.isOpen && (
+                <ByOpening before={`Opening ${siteConfig.openingLabel} at `} after="Now open at " />
+              )}
+              {newLocation.address}
+            </span>
           </figcaption>
         </figure>
       </div>

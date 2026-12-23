@@ -44,7 +44,7 @@ export function Header() {
         </nav>
 
         <PrimaryCta
-          openLabel="Order Now"
+          openLabel="Call Us"
           closedLabel="Opening Soon"
           className="hidden items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-black transition hover:bg-accent-dark md:flex"
         />
@@ -73,7 +73,7 @@ export function Header() {
             </a>
           ))}
           <PrimaryCta
-            openLabel={`Order Now · ${siteConfig.phoneDisplay}`}
+            openLabel={`Call Us · ${siteConfig.phoneDisplay}`}
             className="mt-4 flex items-center justify-center gap-2 rounded-full bg-accent px-5 py-3 font-semibold text-black"
           />
         </nav>

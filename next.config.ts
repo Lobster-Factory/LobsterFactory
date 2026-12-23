@@ -9,6 +9,8 @@ const nextConfig: NextConfig = {
   basePath,
   assetPrefix: basePath ? `${basePath}/` : "",
   trailingSlash: true,
+  // Lets the static HTML and the browser agree on whether opening day has passed (by-opening.tsx).
+  env: { NEXT_PUBLIC_BUILT_AT: process.env.NEXT_PUBLIC_BUILT_AT ?? String(Date.now()) },
 };
 
 export default nextConfig;

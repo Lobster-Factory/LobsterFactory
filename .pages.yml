@@ -8,8 +8,14 @@ content:
     format: json
     fields:
       - name: isOpen
-        label: We are open (turns on hours, directions and Call to Order)
+        label: We are open (turns on hours, directions and the Call Us button)
         type: boolean
+      - name: openingAt
+        label: "Opening moment; wording changes to Now open after it (e.g. 2026-12-24T12:00:00-05:00)"
+        type: string
+      - name: openingLabel
+        label: Opening date as shown before opening (e.g. Thursday, December 24)
+        type: string
       - name: name
         label: Restaurant name
         type: string
@@ -49,6 +55,9 @@ content:
         fields:
           - { name: day, label: "Days (e.g. Monday – Friday)", type: string }
           - { name: time, label: "Hours (e.g. 5 PM – 11 PM)", type: string }
+      - name: hoursNote
+        label: Note under the hours (e.g. Open on all holidays)
+        type: string
       - name: delivery
         label: Delivery apps
         type: object
@@ -57,12 +66,14 @@ content:
           - { name: ubereats, label: Uber Eats store link, type: string }
           - { name: doordash, label: DoorDash store link, type: string }
       - name: newLocation
-        label: New location pane ("Opening soon")
+        label: Red banner (opening / now open)
         type: object
         fields:
           - { name: enabled, label: Show the pane, type: boolean }
-          - { name: heading, label: Heading, type: string }
-          - { name: text, label: Message, type: text }
+          - { name: heading, label: Heading before opening, type: string }
+          - { name: text, label: Message before opening, type: text }
+          - { name: openHeading, label: Heading once open, type: string }
+          - { name: openText, label: Message once open, type: text }
           - { name: address, label: New address, type: string }
       - name: story
         label: Our Story section

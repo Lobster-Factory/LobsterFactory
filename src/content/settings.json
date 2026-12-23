@@ -1,8 +1,10 @@
 {
-  "isOpen": false,
+  "isOpen": true,
+  "openingAt": "2026-12-24T12:00:00-05:00",
+  "openingLabel": "Thursday, December 24",
   "name": "Lobster Factory",
   "tagline": "Boil & Grill",
-  "description": "Seafood feasts, boils, lobster favourites and steaks off the grill. Lobster Factory Boil & Grill is opening soon at 4750 Yonge St (Yonge & Sheppard), Toronto.",
+  "description": "Seafood feasts, boils, lobster favourites and steaks off the grill at 4750 Yonge St (Yonge & Sheppard), Toronto. Dine in from December 24, 2026. Open every day until midnight, holidays included.",
   "phone": "+14162059746",
   "phoneDisplay": "(416) 205-9746",
   "smsBody": "Hi! I have a question for Lobster Factory:",
@@ -16,14 +18,15 @@
   },
   "hours": [
     {
-      "day": "Monday – Friday",
-      "time": "5 PM – 11 PM"
+      "day": "Monday – Thursday",
+      "time": "12 PM – 12 AM"
     },
     {
-      "day": "Saturday – Sunday",
-      "time": "12 PM – 12 AM"
+      "day": "Friday – Sunday",
+      "time": "11 AM – 12 AM"
     }
   ],
+  "hoursNote": "Open on all holidays",
   "delivery": {
     "enabled": false,
     "ubereats": "",
@@ -31,8 +34,10 @@
   },
   "newLocation": {
     "enabled": true,
-    "heading": "Opening Soon",
-    "text": "Our new dine-in restaurant is almost ready, with seafood feasts, boils, lobster favourites and steaks off the grill. Follow us on Instagram for the opening date.",
+    "heading": "Grand Opening: Thursday, December 24",
+    "text": "Doors open at 12 PM. Join us for seafood feasts, boils, lobster favourites and steaks off the grill. We're open on all holidays.",
+    "openHeading": "Now Open",
+    "openText": "Come dine with us for seafood feasts, boils, lobster favourites and steaks off the grill. We're open on all holidays.",
     "address": "4750 Yonge St, Toronto (Yonge & Sheppard)"
   },
   "story": {
@@ -43,7 +48,7 @@
       "Every order, every kind review, and every time you told a friend about us helped us get here. To everyone who's supported us along the way: thank you for growing with us.",
       "Now we're leveling up with our own dine-in restaurant at Yonge & Sheppard, with a full menu of seafood feasts, lobster favourites and steaks off the grill. We can't wait to see some familiar faces around the table, meet a few new ones, and serve you a boil at your table."
     ],
-    "signoff": "Coming soon. Follow us for the opening date!"
+    "signoff": "Follow us on Instagram"
   },
   "social": {
     "instagram": "https://www.instagram.com/lobsterfactory335/",

@@ -1,5 +1,6 @@
 import { Clock, Mail, MapPin, Navigation, Phone } from "lucide-react";
 import { siteConfig } from "@/lib/site";
+import { ByOpening } from "@/components/by-opening";
 import { PrimaryCta } from "@/components/primary-cta";
 import { DeliveryLinks } from "@/components/delivery-links";
 
@@ -21,6 +22,16 @@ export function Visit() {
             <li className="flex items-start gap-4">
               <Clock size={20} className="mt-0.5 shrink-0 text-accent" />
               <span className="space-y-1">
+                {siteConfig.isOpen && (
+                  <ByOpening
+                    before={
+                      <span className="block font-semibold text-accent">
+                        Opening {siteConfig.openingLabel}
+                      </span>
+                    }
+                    after={null}
+                  />
+                )}
                 {siteConfig.isOpen
                   ? siteConfig.hours.map((h) => (
                       <span key={h.day} className="block">
@@ -28,6 +39,9 @@ export function Visit() {
                       </span>
                     ))
                   : "Not open yet. Opening date and hours coming soon."}
+                {siteConfig.isOpen && siteConfig.hoursNote && (
+                  <span className="block text-muted">{siteConfig.hoursNote}</span>
+                )}
               </span>
             </li>
             <li className="flex items-center gap-4">

@@ -5,6 +5,7 @@ import Image from "next/image";
 import { ChevronLeft, ChevronRight, MapPin } from "lucide-react";
 import { siteConfig } from "@/lib/site";
 import { withBasePath } from "@/lib/base-path";
+import { ByOpening } from "@/components/by-opening";
 import { PrimaryCta } from "@/components/primary-cta";
 import { DeliveryLinks } from "@/components/delivery-links";
 
@@ -70,10 +71,13 @@ export function Hero() {
             Seafood feasts and boils with lobster, king crab and Dungeness crab, cooked fresh in our
             signature sauces. Plus lobster favourites and steaks off the grill.
           </p>
-          {!siteConfig.isOpen && (
+          {siteConfig.isOpen && (
             <p className="mt-5 flex items-start gap-2 font-semibold text-white">
               <MapPin size={18} className="mt-0.5 shrink-0 text-accent" aria-hidden />
-              Opening soon at {siteConfig.newLocation.address}
+              <span>
+                <ByOpening before={`Opening ${siteConfig.openingLabel} at`} after="Now open at" />{" "}
+                {siteConfig.newLocation.address}
+              </span>
             </p>
           )}
           <div className="mt-8 flex flex-wrap gap-3">
