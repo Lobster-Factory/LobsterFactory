@@ -28,7 +28,9 @@
   ],
   "hoursNote": "Open on all holidays",
   "delivery": {
-    "enabled": false
+    "enabled": true,
+    "ubereats": "https://www.ubereats.com/ca/store/lobster-factory-boil-and-gril/S8CZmx6iXlaqErBh7LbC_Q",
+    "doordash": "https://www.doordash.com/store/lobster-factory-boil-&-grill-north-york-52544187/122816746/"
   },
   "newLocation": {
     "enabled": false,
