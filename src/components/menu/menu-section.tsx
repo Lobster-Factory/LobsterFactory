@@ -29,8 +29,9 @@ function Category({ section }: { section: MenuCategory }) {
         {section.blocks.map((block, b) => (
           <div key={b}>
             {block.heading && (
-              <h4 className="mb-3 border-b border-line pb-2 font-heading text-lg font-bold uppercase tracking-wide text-hot">
+              <h4 className="mb-3 flex items-baseline justify-between gap-3 border-b border-line pb-2 font-heading text-lg font-bold uppercase tracking-wide text-hot">
                 {block.heading}
+                {block.price && <span className="text-accent">{formatPrice(block.price)}</span>}
               </h4>
             )}
             <ul className="space-y-3">

@@ -102,13 +102,12 @@ const toMenuItem = (item: { name: string; price?: string; detail?: string }) => 
 
 // Option lists (sauces, heat, temperatures) aren't dishes, so only the dishes are listed.
 const menuJsonSections = menuSections
-  .filter((s) => s.id !== "boils")
   .map((s) => ({
     "@type": "MenuSection",
     name: [s.title, s.accent].filter(Boolean).join(" ").replace(":", ""),
     ...(s.intro ? { description: s.intro } : {}),
-    hasMenuItem: (s.id === "steaks" ? s.blocks.slice(0, 1) : s.blocks)
-      .flatMap((b) => (s.id === "feasts" ? [{ name: b.heading ?? "", price: "Market price" }] : b.items))
+    hasMenuItem: (s.id === "steaks" || s.id === "boils" ? s.blocks.slice(0, 1) : s.blocks)
+      .flatMap((b) => (s.id === "feasts" ? [{ name: b.heading ?? "", price: b.price }] : b.items))
       .map(toMenuItem),
   }));
 

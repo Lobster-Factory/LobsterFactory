@@ -160,6 +160,7 @@ content:
             list: true
             fields:
               - { name: heading, label: "Group heading (e.g. Feast for 1); leave empty for none", type: string }
+              - { name: price, label: "Price for the whole group (e.g. 39.99); leave empty for none", type: string }
               - name: items
                 label: Items
                 type: object

@@ -2,7 +2,7 @@
 import raw from "@/content/menu.json";
 
 export type MenuItem = { name: string; price?: string; detail?: string };
-export type MenuBlock = { heading?: string; items: MenuItem[] };
+export type MenuBlock = { heading?: string; price?: string; items: MenuItem[] };
 export type MenuCategory = {
   id: string;
   title?: string;

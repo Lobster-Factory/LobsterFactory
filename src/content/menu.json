@@ -1,55 +1,77 @@
 {
-  "intro": "Our dine-in menu for Yonge & Sheppard. Seafood feasts and boils are market price.",
+  "intro": "Our dine-in menu for Yonge & Sheppard. Seafood prices follow the market and may change.",
   "sections": [
     {
       "id": "feasts",
       "title": "Seafood",
       "accent": "Feasts",
-      "intro": "Market price on all selections.",
+      "intro": "Pick a flavour and heat level for your seafood: OG Sauce, Cajun, Lemon Pepper or Garlic, from Mild to Extra Hot.",
       "blocks": [
         {
           "heading": "Feast for 1",
+          "price": "39.99",
           "items": [
-            { "name": "Choice of 2", "detail": "Shrimp ½ lb · Headless Shrimp ½ lb (+$3/order) · Mussels ½ lb · Clams ½ lb" },
-            { "name": "Choice of 1", "detail": "Factory Fried Rice (seafood, chicken or sausage) · Factory Seafood Pasta" },
-            { "name": "Comes with", "detail": "Cajun Fries" }
+            { "name": "Choice of 2 seafoods", "detail": "Shrimp · Headless Shrimp (+$3) · Mussels · Clams, ½ lb each" },
+            { "name": "Rice or pasta", "detail": "Fried rice (seafood, chicken or sausage) or seafood pasta" },
+            { "name": "Fries", "detail": "Regular or Cajun" }
           ]
         },
         {
           "heading": "Feast for 2",
+          "price": "59.99",
           "items": [
-            { "name": "Choice of 1", "detail": "Snow Crab ½ lb · Lobster Tail" },
-            { "name": "Choice of 2", "detail": "Shrimp ½ lb · Headless Shrimp ½ lb (+$3/order) · Mussels ½ lb · Clams ½ lb" },
-            { "name": "Choice of 1", "detail": "Factory Fried Rice (seafood, chicken or sausage) · Factory Seafood Pasta" },
-            { "name": "Comes with", "detail": "Cajun Fries and 2 regular sides (corn, steamed rice, potato, boiled egg)" }
+            { "name": "Snow Crab or Lobster Tail", "detail": "½ lb of snow crab or one lobster tail, with its own flavour and heat" },
+            { "name": "Choice of 2 seafoods", "detail": "Shrimp · Headless Shrimp (+$3) · Mussels · Clams, ½ lb each" },
+            { "name": "Choice of 2 sides", "detail": "Corn · Potato · Steamed Rice · Boiled Egg" },
+            { "name": "Rice or pasta", "detail": "Fried rice (seafood, chicken or sausage) or seafood pasta" },
+            { "name": "Fries", "detail": "Regular or Cajun" }
           ]
         },
         {
           "heading": "Family Feast",
+          "price": "135.99",
           "items": [
-            { "name": "Lobster & Dungeness Crab" },
-            { "name": "Choice of 2", "detail": "Shrimp ½ lb · Headless Shrimp ½ lb (+$3/order) · Mussels ½ lb · Clams ½ lb" },
-            { "name": "Choice of 1", "detail": "Factory Fried Rice (seafood, chicken or sausage) · Factory Seafood Pasta" },
-            { "name": "Comes with", "detail": "Cajun Fries and 4 regular sides (corn, steamed rice, potato, boiled egg)" }
+            { "name": "Lobster & Dungeness Crab", "detail": "Each with its own flavour and heat" },
+            { "name": "Choice of 2 seafoods", "detail": "Shrimp · Mussels · Clams, ½ lb each" },
+            { "name": "Choice of 4 sides", "detail": "Corn · Potato · Steamed Rice · Boiled Egg" },
+            { "name": "Rice or pasta", "detail": "Fried rice (seafood, chicken or sausage) or seafood pasta" },
+            { "name": "Fries", "detail": "Regular or Cajun" }
           ]
         }
       ]
     },
     {
       "id": "boils",
-      "title": "",
-      "accent": "Boils",
-      "intro": "Includes 2 sides: corn, potato, boiled egg and rice. Market price on all selections.",
+      "title": "Build Your",
+      "accent": "Boil",
+      "intro": "Choose an individual boil or mix and match, then your flavour and heat. Includes 2 sides: corn, potato, steamed rice or boiled egg.",
       "blocks": [
         {
-          "heading": "Step 1 · Choose your boil",
+          "heading": "Individual Boil",
           "items": [
-            { "name": "Factory Boil: You Can Choose", "detail": "Lobster · King Crab · Dungeness Crab · Snow Crab · Crawfish · Shrimp · Headless Shrimp · Mussels · Clams" },
-            { "name": "Build Your Boil: Mix & Match", "detail": "Choose any 2 favourites, ½ lb per selection: Snow Crab · Crawfish · Shrimp · Headless Shrimp · Mussels · Clams" }
+            { "name": "King Crab", "price": "95.99" },
+            { "name": "Lobster", "price": "65.99" },
+            { "name": "Dungeness Crab", "price": "59.99" },
+            { "name": "Snow Crab", "price": "49.99" },
+            { "name": "Crawfish", "price": "28.99" },
+            { "name": "Shrimp", "price": "19.99" },
+            { "name": "Headless Shrimp", "price": "22.99" },
+            { "name": "Mussels", "price": "19.99" },
+            { "name": "Clams", "price": "18.99" }
           ]
         },
         {
-          "heading": "Step 2 · Choose your flavour",
+          "heading": "Mix & Match",
+          "price": "19.99",
+          "items": [
+            { "name": "Choose any 2", "detail": "Shrimp · Mussels · Clams, ½ lb each · Chicken Slices" },
+            { "name": "Headless Shrimp, ½ lb", "price": "+3.00" },
+            { "name": "Crawfish, ½ lb", "price": "+4.50" },
+            { "name": "Snow Crab, ½ lb", "price": "+15.00" }
+          ]
+        },
+        {
+          "heading": "Choose your flavour",
           "items": [
             { "name": "OG Sauce", "detail": "Cajun, lemon pepper, garlic and our secret seasoning, for the richest flavour." },
             { "name": "Cajun", "detail": "A bold blend of paprika. A medley of savoury and spice." },
@@ -58,7 +80,7 @@
           ]
         },
         {
-          "heading": "Step 3 · Choose your heat",
+          "heading": "Choose your heat",
           "items": [
             { "name": "Mild" },
             { "name": "Medium" },
@@ -204,6 +226,28 @@
             { "name": "OG Sauce", "detail": "Cajun, lemon pepper, garlic and our secret seasoning." },
             { "name": "Cajun", "detail": "A bold blend of paprika. A medley of savoury and spice." },
             { "name": "Garlic Butter", "detail": "Roasted garlic butter infused with secret seasoning." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": "",
+      "accent": "Drinks",
+      "intro": "",
+      "blocks": [
+        {
+          "heading": "",
+          "items": [
+            { "name": "Coke", "price": "2.99" },
+            { "name": "Diet Coke", "price": "2.99" },
+            { "name": "Coke Zero", "price": "2.99" },
+            { "name": "Sprite", "price": "2.99" },
+            { "name": "Canada Dry", "price": "2.99" },
+            { "name": "Fuze Lemon Iced Tea", "price": "2.99" },
+            { "name": "Iced Tea", "price": "2.99" },
+            { "name": "Apple Juice", "price": "2.99" },
+            { "name": "Pineapple Juice", "price": "2.99" }
           ]
         }
       ]
