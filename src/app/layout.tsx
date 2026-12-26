@@ -1,16 +1,10 @@
 import type { Metadata } from "next";
-import { Inter, Oswald, Playfair_Display, Rye } from "next/font/google";
+import { Inter, Oswald, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import { toOpeningHours } from "@/lib/hours";
 import { siteConfig } from "@/lib/site";
 import { menuSections } from "@/data/menu";
 import { Analytics } from "@/components/analytics";
-
-const rye = Rye({
-  weight: "400",
-  subsets: ["latin"],
-  variable: "--font-rye",
-});
 
 const oswald = Oswald({
   subsets: ["latin"],
@@ -123,7 +117,7 @@ const jsonLd = {
   email: siteConfig.email,
   url: siteConfig.url,
   image: [`${siteConfig.url}/gallery/new/boil-15.jpg`, `${siteConfig.url}/hero-boil.jpg`],
-  logo: `${siteConfig.url}/logo.jpg`,
+  logo: `${siteConfig.url}/logo.png`,
   acceptsReservations: true,
   hasMap: siteConfig.directionsUrl,
   // Only published while open, so Google never shows hours for a closed restaurant.
@@ -148,7 +142,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en-CA"
-      className={`${rye.variable} ${oswald.variable} ${inter.variable} ${playfair.variable} h-full antialiased`}
+      className={`${oswald.variable} ${inter.variable} ${playfair.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col bg-paper text-ink">
         {children}

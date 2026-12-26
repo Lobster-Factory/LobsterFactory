@@ -26,7 +26,6 @@
   --color-accent-dark: var(--accent-dark);
   --color-hot: var(--hot);
   --color-hot-dark: var(--hot-dark);
-  --font-brand: var(--font-rye);
   --font-heading: var(--font-oswald);
   --font-sans: var(--font-inter);
   --font-serif: var(--font-playfair);
@@ -34,7 +33,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 5rem;
+  scroll-padding-top: 6rem;
 }
 
 body {

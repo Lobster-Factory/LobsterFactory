@@ -80,7 +80,7 @@ export function SocialProof() {
               <div className="flex items-center gap-3">
                 <span className="flex h-12 w-12 items-center justify-center overflow-hidden rounded-full bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] p-[2px]">
                   <Image
-                    src={withBasePath("/logo.jpg")}
+                    src={withBasePath("/logo.png")}
                     alt=""
                     width={44}
                     height={44}

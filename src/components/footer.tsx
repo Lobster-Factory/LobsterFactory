@@ -1,4 +1,6 @@
+import Image from "next/image";
 import { InstagramIcon, TiktokIcon } from "@/components/icons";
+import { withBasePath } from "@/lib/base-path";
 import { siteConfig } from "@/lib/site";
 
 export function Footer() {
@@ -6,8 +8,14 @@ export function Footer() {
     <footer className="border-t border-line bg-black py-10 text-white/80">
       <div className="mx-auto flex max-w-6xl flex-col gap-6 px-4 sm:flex-row sm:items-center sm:justify-between sm:px-6">
         <div>
-          <p className="font-brand text-2xl text-white">{siteConfig.name}</p>
-          <p className="mt-1 text-sm">
+          <Image
+            src={withBasePath("/logo-full.png")}
+            alt={`${siteConfig.name} ${siteConfig.tagline}`}
+            width={640}
+            height={395}
+            className="h-auto w-48"
+          />
+          <p className="mt-4 text-sm">
             {siteConfig.isOpen ? "" : "Opening soon: "}
             {siteConfig.fullAddress} ·{" "}
             <a href={`tel:${siteConfig.phone}`} className="hover:text-white">

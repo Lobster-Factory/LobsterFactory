@@ -19,16 +19,16 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-line bg-card/95 backdrop-blur">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
-        <a href="#home" className="flex items-center gap-3">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-2 sm:px-6">
+        <a href="#home" className="shrink-0">
           <Image
-            src={withBasePath("/logo.jpg")}
-            alt=""
-            width={44}
-            height={44}
-            className="h-11 w-11 rounded-full object-cover"
+            src={withBasePath("/logo-full.png")}
+            alt={`${siteConfig.name} ${siteConfig.tagline}`}
+            width={640}
+            height={395}
+            priority
+            className="h-16 w-auto sm:h-[4.5rem]"
           />
-          <span className="font-brand text-xl leading-none text-ink">{siteConfig.name}</span>
         </a>
 
         <nav className="hidden items-center gap-8 md:flex" aria-label="Main">

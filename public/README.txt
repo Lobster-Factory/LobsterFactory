@@ -2,7 +2,7 @@ Drop these image files here with the exact names below and they'll be picked up 
 All of them fail gracefully if missing (hero falls back to an animated gradient, gallery tiles
 fall back to a small icon + caption), so nothing breaks in the meantime.
 
-- logo.jpg                      -> circular Lobster Factory logo (header) [added]
+- logo-full.png / logo.png       -> Lobster Factory logo (header and footer / square version) [added]
 - hero-boil.jpg                 -> full-width photo behind the homepage hero [added]
 - og-image.png (1200x630)       -> social share preview image (Open Graph / Twitter)
 
